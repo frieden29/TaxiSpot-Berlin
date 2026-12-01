@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:31:05.044450+00:00",
+  "updatedAt": "2026-12-01T02:17:18.707997+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,46 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "LvZ18QLFQhseijZZvsRmU",
-      "name": "WIR ARBEITEN DRAN - Stand-up Comedy Berlin",
-      "date": "2026-11-30",
-      "time": "20:00:00",
-      "venue": "Oblomov Kreuzkoelln",
-      "latitude": "52.49017",
-      "longitude": "13.42611",
-      "url": "https://www.universe.com/events/wir-arbeiten-dran-stand-up-comedy-berlin-tickets-LF359S?ref=ticketmaster"
-    },
-    {
-      "id": "LvZ18QpQqoBN2YYZ00qzd",
-      "name": "Honey Slam Berlin – Poetryslam ohne traurige Texte!",
-      "date": "2026-11-30",
-      "time": "20:00:00",
-      "venue": "Tati Goes Underground",
-      "latitude": "52.53198",
-      "longitude": "13.41407",
-      "url": "https://www.universe.com/events/honey-slam-berlin-poetryslam-ohne-traurige-texte-tickets-W6N8T5?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vJdFSob",
-      "name": "ELMIENE - Sounds For Someone Tour 2026",
-      "date": "2026-11-30",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.49955",
-      "longitude": "13.35052",
-      "url": "https://www.ticketmaster.de/event/elmiene-sounds-for-someone-tour-2026-tickets/1983233458?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kq0A9u4",
-      "name": "YAEGER - Seasick Tour 2026",
-      "date": "2026-11-30",
-      "time": "20:00:00",
-      "venue": "Kantine am Berghain",
-      "latitude": "52.51098",
-      "longitude": "13.44159",
-      "url": "https://www.ticketmaster.de/event/yaeger-seasick-tour-2026-tickets/764157355?language=en-us"
     },
     {
       "id": "LvZ18QxiaY5gHC8ZvDxH8",
@@ -4612,6 +4572,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1472536689?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1k-Aep-k",
+      "name": "Lancey Foux - The Time Of Our Lives Tour",
+      "date": "2027-04-02",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.51177",
+      "longitude": "13.42638",
+      "url": "https://www.ticketmaster.de/event/lancey-foux-the-time-of-our-lives-tour-tickets/845096846?language=en-us"
+    },
+    {
       "id": "LvZ18QPITODlBe27RyIQ5",
       "name": "The Epic Comedy Showcase — English Stand-up Comedy in Berlin",
       "date": "2027-04-02",
@@ -6742,6 +6712,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1370796144?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vfoobOg",
+      "name": "The Jack Wharff Band - The Coming Home World Tour 2027",
+      "date": "2027-06-23",
+      "time": "19:00:00",
+      "venue": null,
+      "latitude": "52.50833",
+      "longitude": "13.45493",
+      "url": "https://www.ticketmaster.de/event/the-jack-wharff-band-the-coming-home-world-tour-2027-tickets/1511458835?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1kvFj8-3",
       "name": "Pierce The Veil - Europe 2027",
       "date": "2027-06-23",
@@ -6970,6 +6950,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1905402577?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kugp3Ak",
+      "name": "Christopher Cross - European Summer Tour 2027",
+      "date": "2027-07-05",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.52076",
+      "longitude": "13.38837",
+      "url": "https://www.ticketmaster.de/event/christopher-cross-european-summer-tour-2027-tickets/375592146?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kCZ4Y_z",
@@ -8440,6 +8430,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/mario-barth-manner-sind-anstrengend-sagen-die-frauen-%7C-suite-tickets/1574045900?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kqfrk1e",
+      "name": "MEUTE",
+      "date": "2028-04-06",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.53117",
+      "longitude": "13.45067",
+      "url": "https://www.ticketmaster.de/event/meute-tickets/754786282?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kOb_NbP",
