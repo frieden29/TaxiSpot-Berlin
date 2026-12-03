@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:44:28.936556+00:00",
+  "updatedAt": "2026-12-03T07:32:18.689794+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,76 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1kFd0xo8",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-02",
-      "time": "18:30:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/203922450?language=en-us"
-    },
-    {
-      "id": "LvZ18QxkY2DCiXZZvGjx0",
-      "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
-      "date": "2026-12-02",
-      "time": "20:00:00",
-      "venue": "The Wall Comedy",
-      "latitude": "52.51092",
-      "longitude": "13.46134",
-      "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16va6-F8Z",
-      "name": "Ledbyher - Midwinter Tour",
-      "date": "2026-12-02",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.50833",
-      "longitude": "13.45493",
-      "url": "https://www.ticketmaster.de/event/ledbyher-midwinter-tour-tickets/1247848400?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1AJ4PkA",
-      "name": "PUR | Box-Seat in the Ticketmaster Suite",
-      "date": "2026-12-02",
-      "time": "20:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/pur-%7C-box-seat-in-the-ticketmaster-suite-tickets/26565185?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kCZbw_a",
-      "name": "8LANCO - Something Brighter Tour",
-      "date": "2026-12-02",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.50032",
-      "longitude": "13.43648",
-      "url": "https://www.ticketmaster.de/event/8lanco-something-brighter-tour-tickets/380632649?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kaxGwbZ",
-      "name": "WesGhost - If It's Not Forever",
-      "date": "2026-12-02",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.46438",
-      "longitude": "13.43338",
-      "url": "https://www.ticketmaster.de/event/wesghost-if-its-not-forever-tickets/262332600?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kb31pOE",
-      "name": "James Smith - GOLDEN AGE EUROPE TOUR 2026",
-      "date": "2026-12-02",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.53839",
-      "longitude": "13.41299",
-      "url": "https://www.ticketmaster.de/event/james-smith-golden-age-europe-tour-2026-tickets/612296827?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v-wq_Oa",
@@ -2882,6 +2812,16 @@
       "url": "https://www.ticketmaster.de/event/dagny-europe-2027-tickets/21792234?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vFs4Fob",
+      "name": "Ecco2k - Echo Tour",
+      "date": "2027-02-16",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.49955",
+      "longitude": "13.35052",
+      "url": "https://www.ticketmaster.de/event/ecco2k-echo-tour-tickets/1231548458?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vqa0Y--",
       "name": "Flowerovlove",
       "date": "2027-02-16",
@@ -3192,14 +3132,14 @@
       "url": "https://www.ticketmaster.de/event/dead-poet-society-tickets/898679570?language=en-us"
     },
     {
-      "id": "Z698xZC2Z1kv_Q84e",
+      "id": "Z698xZC2Z1kaIob_F",
       "name": "Aziz Ansari - Hypothetical Tour",
       "date": "2027-02-24",
       "time": "19:00:00",
       "venue": "PUNCH L!NE Club Berlin",
       "latitude": "52.50738",
       "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/aziz-ansari-hypothetical-tour-tickets/59690542?language=en-us"
+      "url": "https://www.ticketmaster.de/event/aziz-ansari-hypothetical-tour-tickets/268458648?language=en-us"
     },
     {
       "id": "LvZ18QPITyaos7lrlaLXf",
@@ -4902,6 +4842,16 @@
       "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
+      "id": "Z698xZC2Z16vZyQou3",
+      "name": "Marco Gianni - Jubiläumsspecial Berlin",
+      "date": "2027-04-16",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/marco-gianni-jubilaumsspecial-berlin-tickets/1039691352?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1kfwPFxk",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-16",
@@ -4952,6 +4902,16 @@
       "url": "https://www.ticketmaster.de/event/maffay-oerding-nashville-live-2027-%7C-logen-seat-tickets/2031308701?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vAOFgkp",
+      "name": "DO NOTHING - Friend World Eurotour",
+      "date": "2027-04-17",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.50763",
+      "longitude": "13.45436",
+      "url": "https://www.ticketmaster.de/event/do-nothing-friend-world-eurotour-tickets/1160235196?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vpk__J9",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-17",
@@ -4960,6 +4920,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1586659997?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kFp_wa-",
+      "name": "Marco Gianni - Jubiläumsspecial Berlin",
+      "date": "2027-04-17",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/marco-gianni-jubilaumsspecial-berlin-tickets/216672261?language=en-us"
     },
     {
       "id": "LvZ18QmRUwU3mtxaaNqiO",
@@ -5492,6 +5462,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1766978674?language=en-us"
     },
     {
+      "id": "LvZ18QYWAAcmIJhblPhDU",
+      "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
+      "date": "2027-05-05",
+      "time": "20:00:00",
+      "venue": "The Wall Comedy",
+      "latitude": "52.51092",
+      "longitude": "13.46134",
+      "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1AzoM8k",
       "name": "ANGÈLE - INSTINCT TOUR",
       "date": "2027-05-05",
@@ -5570,6 +5550,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/305968685?language=en-us"
+    },
+    {
+      "id": "LvZ18QYWAGqVYUZc0g5Gw",
+      "name": "The Epic Comedy Showcase — English Stand-up Comedy in Berlin",
+      "date": "2027-05-07",
+      "time": "20:30:00",
+      "venue": "Zosch",
+      "latitude": "52.52601",
+      "longitude": "13.39366",
+      "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vO0-P1F",
@@ -5680,6 +5670,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1758283620?language=en-us"
+    },
+    {
+      "id": "LvZ18QYWAAcmIJhblPhDM",
+      "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
+      "date": "2027-05-12",
+      "time": "20:00:00",
+      "venue": "The Wall Comedy",
+      "latitude": "52.51092",
+      "longitude": "13.46134",
+      "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v70_Kx9",
@@ -5832,6 +5832,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/472245823?language=en-us"
     },
     {
+      "id": "LvZ18QYWAGqVYUZc0g5GS",
+      "name": "The Epic Comedy Showcase — English Stand-up Comedy in Berlin",
+      "date": "2027-05-14",
+      "time": "20:30:00",
+      "venue": "Zosch",
+      "latitude": "52.52601",
+      "longitude": "13.39366",
+      "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k-J83jt",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-05-15",
@@ -5942,6 +5952,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/702581299?language=en-us"
     },
     {
+      "id": "LvZ18QYWAAcmIJhblPhDz",
+      "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
+      "date": "2027-05-19",
+      "time": "20:00:00",
+      "venue": "The Wall Comedy",
+      "latitude": "52.51092",
+      "longitude": "13.46134",
+      "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16eeffxPV",
       "name": "Loreen: The Wildfire Tour",
       "date": "2027-05-19",
@@ -6030,6 +6050,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/greta-van-fleet-into-the-beginning-%7C-premium-packages-tickets/738506147?language=en-us"
+    },
+    {
+      "id": "LvZ18QYWAGqVYUZc0g5GV",
+      "name": "The Epic Comedy Showcase — English Stand-up Comedy in Berlin",
+      "date": "2027-05-21",
+      "time": "20:30:00",
+      "venue": "Zosch",
+      "latitude": "52.52601",
+      "longitude": "13.39366",
+      "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
     },
     {
       "id": "LvZ18QQbtb51AEOZ0O156",
@@ -6182,6 +6212,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1702492675?language=en-us"
     },
     {
+      "id": "LvZ18QYWAAcmIJhblPhDy",
+      "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
+      "date": "2027-05-26",
+      "time": "20:00:00",
+      "venue": "The Wall Comedy",
+      "latitude": "52.51092",
+      "longitude": "13.46134",
+      "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1kuFj-fg",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-05-27",
@@ -6240,6 +6280,16 @@
       "latitude": "52.50738",
       "longitude": "13.37218",
       "url": "https://www.ticketmaster.de/event/simon-stablein-absolute-frechheit-tickets/157846963?language=en-us"
+    },
+    {
+      "id": "LvZ18QYWAGqVYUZc0g5Gg",
+      "name": "The Epic Comedy Showcase — English Stand-up Comedy in Berlin",
+      "date": "2027-05-28",
+      "time": "20:30:00",
+      "venue": "Zosch",
+      "latitude": "52.52601",
+      "longitude": "13.39366",
+      "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
     },
     {
       "id": "LvZ18QQ_aCOJ3vYZi4fxl",
@@ -8050,6 +8100,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/jean-michel-jarre-oxygene--beyond-tour-%7C-box-seat-tickets/1028377953?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1A-0E8t",
+      "name": "Slayyyter - wor$t man in the world tour",
+      "date": "2027-10-04",
+      "time": "19:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-tickets/21927429?language=en-us"
     },
     {
       "id": "LvZ18Qthi4E0EGk8RFu0a",
