@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:58:35.983390+00:00",
+  "updatedAt": "2026-12-04T20:54:39.857146+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,26 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16evwGwC_",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-04",
-      "time": "15:30:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/2072332399?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16v490NOE",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-04",
-      "time": "16:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1557923827?language=en-us"
     },
     {
       "id": "LvZ18QOs_eeaEDOZzDUZy",
@@ -90,46 +70,6 @@
       "latitude": "52.50152",
       "longitude": "13.38175",
       "url": "https://www.universe.com/events/ariana-baborie-toll-die-energie-tickets-L93JFG?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vkK4F4F",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-04",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1193548548?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vxk707S",
-      "name": "Charlotte Plank - €UROSTARZ TOUR",
-      "date": "2026-12-04",
-      "time": "20:00:00",
-      "venue": "Kantine am Berghain",
-      "latitude": "52.51098",
-      "longitude": "13.44159",
-      "url": "https://www.ticketmaster.de/event/charlotte-plank-urostarz-tour-tickets/1886124133?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kq-7oA9",
-      "name": "Ulle & Rick - Live auf Tour 2026",
-      "date": "2026-12-04",
-      "time": "20:00:00",
-      "venue": "Colosseum",
-      "latitude": "52.54782",
-      "longitude": "13.41212",
-      "url": "https://www.ticketmaster.de/event/ulle--rick-live-auf-tour-2026-tickets/761111157?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kqVvIAU",
-      "name": "JULIA WOLF - Deep End World Tour 2026",
-      "date": "2026-12-04",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.46438",
-      "longitude": "13.43338",
-      "url": "https://www.ticketmaster.de/event/julia-wolf-deep-end-world-tour-2026-tickets/774068176?language=en-us"
     },
     {
       "id": "LvZ18QxkmlR0HqZZvegeS",
@@ -3093,7 +3033,7 @@
     },
     {
       "id": "Z698xZC2Z1kaIob_F",
-      "name": "Aziz Ansari - Hypothetical Tour",
+      "name": "Aziz Ansari: Hypothetical Tour",
       "date": "2027-02-24",
       "time": "19:00:00",
       "venue": "PUNCH L!NE Club Berlin",
@@ -5292,6 +5232,16 @@
       "url": "https://www.ticketmaster.de/event/alfie-jukes-tickets/1530053181?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kJbQkkp",
+      "name": "DUBINSKI - DOWNPOUR TOUR",
+      "date": "2027-04-28",
+      "time": "20:00:00",
+      "venue": "Kulturhaus Insel Berlin",
+      "latitude": "52.48768",
+      "longitude": "13.48072",
+      "url": "https://www.ticketmaster.de/event/dubinski-downpour-tour-tickets/998686196?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1k0gZpfk",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-29",
@@ -6470,6 +6420,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/432031154?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vfgCo_g",
+      "name": "Point North - The Monument World Tour",
+      "date": "2027-06-09",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.53818",
+      "longitude": "13.41259",
+      "url": "https://www.ticketmaster.de/event/point-north-the-monument-world-tour-tickets/1535391675?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vaejdQ8",
@@ -8090,6 +8050,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/jean-michel-jarre-oxygene--beyond-tour-%7C-box-seat-tickets/1028377953?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vpK0IjJ",
+      "name": "Slayyyter - wor$t man in the world tour | Box seat",
+      "date": "2027-10-04",
+      "time": "19:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-%7C-box-seat-tickets/1593928726?language=en-us"
     },
     {
       "id": "Z698xZC2Z1A-0E8t",
