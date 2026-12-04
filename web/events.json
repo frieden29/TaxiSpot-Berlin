@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:32:18.689794+00:00",
+  "updatedAt": "2026-12-04T07:58:35.983390+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,56 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16v-wq_Oa",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-03",
-      "time": "18:30:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1872759809?language=en-us"
-    },
-    {
-      "id": "LvZ18QOUpFURHiZvOPCx2",
-      "name": "Laughs, Pizza & Shots – English Comedy Night in the Heart of Berlin!",
-      "date": "2026-12-03",
-      "time": "19:00:00",
-      "venue": "Cosmic Comedy Club",
-      "latitude": "52.53041",
-      "longitude": "13.4102",
-      "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-KMDNBW?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vbbb4F7",
-      "name": "Tarmo Peltokoski & Hong Kong Philharmonic Orchestra",
-      "date": "2026-12-03",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.51007",
-      "longitude": "13.36896",
-      "url": "https://www.ticketmaster.de/event/tarmo-peltokoski--hong-kong-philharmonic-orchestra-tickets/1618615204?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k43FNqP",
-      "name": "Novulent - Live in Europe 2026",
-      "date": "2026-12-03",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.50763",
-      "longitude": "13.45436",
-      "url": "https://www.ticketmaster.de/event/novulent-live-in-europe-2026-tickets/552223765?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kAoCkp8",
-      "name": "Prateek Kuhad - Europe 2026",
-      "date": "2026-12-03",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.46438",
-      "longitude": "13.43338",
-      "url": "https://www.ticketmaster.de/event/prateek-kuhad-europe-2026-tickets/151386590?language=en-us"
     },
     {
       "id": "Z698xZC2Z16evwGwC_",
@@ -430,16 +380,6 @@
       "latitude": "52.51007",
       "longitude": "13.36896",
       "url": "https://www.ticketmaster.de/event/spectrum-concerts-berlin-tickets/936388427?language=en-us"
-    },
-    {
-      "id": "LvZ18QRHZLXCLzLIHjHqC",
-      "name": "Berlin Bowie Fest – The 80th Birthday Bash",
-      "date": "2026-12-08",
-      "time": "18:00:00",
-      "venue": null,
-      "latitude": "52.49955",
-      "longitude": "13.35052",
-      "url": "https://www.universe.com/events/berlin-bowie-fest-the-80th-birthday-bash-tickets-W986H3?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kfbCA-k",
@@ -850,6 +790,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1811155169?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1k-kjI_0",
+      "name": "Die Fantastischen Vier - Der letzte Bus | Box seat",
+      "date": "2026-12-17",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/die-fantastischen-vier-der-letzte-bus-%7C-box-seat-tickets/846728664?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kjt49_8",
@@ -1560,6 +1510,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/2045786420?language=en-us"
+    },
+    {
+      "id": "LvZ18QRHZLXCLzLIHjHqC",
+      "name": "Berlin Bowie Fest – The 80th Birthday Bash",
+      "date": "2027-01-08",
+      "time": "18:30:00",
+      "venue": null,
+      "latitude": "52.49955",
+      "longitude": "13.35052",
+      "url": "https://www.universe.com/events/berlin-bowie-fest-the-80th-birthday-bash-tickets-W986H3?ref=ticketmaster"
     },
     {
       "id": "LvZ18QmEFgkwwPLwVrnGh",
@@ -4582,6 +4542,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1760589308?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1k093Zjd",
+      "name": "ATEEZ - WORLD TOUR [ZERO TO ALL] | Box seat",
+      "date": "2027-04-07",
+      "time": "19:30:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/ateez-world-tour-zero-to-all-%7C-box-seat-tickets/917480703?language=en-us"
+    },
+    {
       "id": "LvZ18QPITyaos7lrlaLXQ",
       "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
       "date": "2027-04-07",
@@ -4600,6 +4570,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/966713114?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v7yOVAe",
+      "name": "ATEEZ - WORLD TOUR [ZERO TO ALL] | Box seat",
+      "date": "2027-04-08",
+      "time": "19:30:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/ateez-world-tour-zero-to-all-%7C-box-seat-tickets/1139834142?language=en-us"
     },
     {
       "id": "LvZ18QRc9lQdrMD0lX8Hc",
@@ -6532,6 +6512,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/801474372?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kosAP8g",
+      "name": "EBRU GÜNDES | Box seat",
+      "date": "2027-06-11",
+      "time": "21:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/ebru-gundes-%7C-box-seat-tickets/471165435?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16v-YF6aO",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-12",
@@ -8202,6 +8192,16 @@
       "url": "https://www.ticketmaster.de/event/andreas-gabalier-arena-tour-2027-%7C-box-seat-tickets/276905639?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vAFfNAk",
+      "name": "Zah1de | Box seat in the Ticketmaster Suite",
+      "date": "2027-10-17",
+      "time": "18:30:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/zah1de-%7C-box-seat-in-the-ticketmaster-suite-tickets/1148523146?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vPU8wrK",
       "name": "Brit Floyd: ANIMALS 50",
       "date": "2027-10-19",
@@ -8360,6 +8360,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/lets-dance-%7C-box-seat-in-the-ticketmaster-suite-tickets/1348281489?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kf-fx8k",
+      "name": "DIE SCHLAGERNACHT DES JAHRES | Box seat",
+      "date": "2027-11-13",
+      "time": "18:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/die-schlagernacht-des-jahres-%7C-box-seat-tickets/521522406?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kx9bK7y",
