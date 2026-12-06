@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:40:16.721851+00:00",
+  "updatedAt": "2026-12-06T20:36:13.154720+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,46 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "LvZ18QN1r9-hRAOvOSSkx",
-      "name": "BERLIN | Old but Gold Ü30 Hip Hop Party @ Metropol on 2 Floors",
-      "date": "2026-12-05",
-      "time": "22:00:00",
-      "venue": null,
-      "latitude": "52.49955",
-      "longitude": "13.35052",
-      "url": "https://www.universe.com/events/berlin-old-but-gold-u30-hip-hop-party-metropol-on-2-floors-tickets-B41LQM?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vO6q-a8",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-06",
-      "time": "11:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/1807761250?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kooaO3_",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-06",
-      "time": "13:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/451260499?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16eZtG9Qv",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-06",
-      "time": "14:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/2029317681?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z16vabjE49",
       "name": "Eisbären Berlin - Kölner Haie | Box-Seat",
       "date": "2026-12-06",
@@ -72,16 +32,6 @@
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-kolner-haie-%7C-box-seat-tickets/1258727557?language=en-us"
     },
     {
-      "id": "Z698xZC2Z16vFdqNxZ",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-06",
-      "time": "17:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1203763880?language=en-us"
-    },
-    {
       "id": "LvZ18QKZmjIfeHYZ0XBzR",
       "name": "The Sinners Saloon - Burlesque & Cabaret Show",
       "date": "2026-12-06",
@@ -90,36 +40,6 @@
       "latitude": "52.50825",
       "longitude": "13.45271",
       "url": "https://www.universe.com/events/the-sinners-saloon-burlesque-cabaret-show-tickets-5FCHJR?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vft0Pk7",
-      "name": "Brad Williams: Tall Tales Tour",
-      "date": "2026-12-06",
-      "time": "19:30:00",
-      "venue": "Anna Spree",
-      "latitude": "52.51986",
-      "longitude": "13.32693",
-      "url": "https://www.ticketmaster.de/event/brad-williams-tall-tales-tour-tickets/1529925184?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vO9fwab",
-      "name": "Artemas - LOVERCORE / GETTING UP TO NO GOOD Tour",
-      "date": "2026-12-06",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.48684",
-      "longitude": "13.42145",
-      "url": "https://www.ticketmaster.de/event/artemas-lovercore-getting-up-to-no-good-tour-tickets/1817532258?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vPMFp_a",
-      "name": "beabadoobee: The Powerlines Tour",
-      "date": "2026-12-06",
-      "time": "20:00:00",
-      "venue": "Tempodrom",
-      "latitude": "52.50152",
-      "longitude": "13.38175",
-      "url": "https://www.ticketmaster.de/event/beabadoobee-the-powerlines-tour-tickets/1977216649?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vPkv67-",
