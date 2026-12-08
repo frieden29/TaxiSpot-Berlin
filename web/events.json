@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:07:32.747517+00:00",
+  "updatedAt": "2026-12-08T18:36:19.244588+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -3482,6 +3482,16 @@
       "url": "https://www.ticketmaster.de/event/moe-geschichten-die-wir-niemandem-erzahlen-live-2027-tickets/1044892472?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kx80ebb",
+      "name": "Silica Gel - Syn.THE.Size: Ballad of You",
+      "date": "2027-03-18",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.53818",
+      "longitude": "13.41259",
+      "url": "https://www.ticketmaster.de/event/silica-gel-synthesize-ballad-of-you-tickets/890902618?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1kOpF-Oy",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-03-19",
@@ -3810,6 +3820,16 @@
       "latitude": "52.53818",
       "longitude": "13.41259",
       "url": "https://www.ticketmaster.de/event/brooke-combe-too-late-for-tears-tour-tickets/466145820?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1ku-qsqF",
+      "name": "Kiefer - Memory Bomb Tour",
+      "date": "2027-03-30",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.4959",
+      "longitude": "13.38858",
+      "url": "https://www.ticketmaster.de/event/kiefer-memory-bomb-tour-tickets/361771748?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v_JOxko",
@@ -6032,6 +6052,16 @@
       "url": "https://www.ticketmaster.de/event/delil--avie-2ortaks-tour-2027-%7C-premium-package-tickets/635682147?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kGe7gFP",
+      "name": "The Hellp",
+      "date": "2027-06-15",
+      "time": "20:00:00",
+      "venue": "Betonhalle",
+      "latitude": "52.54615",
+      "longitude": "13.36651",
+      "url": "https://www.ticketmaster.de/event/the-hellp-tickets/302135225?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1kj_8Pv8",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-16",
@@ -6040,6 +6070,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/719425050?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v7b_V09",
+      "name": "3OH!3 Presents: The 3EUROH!3 Tour",
+      "date": "2027-06-16",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.46438",
+      "longitude": "13.43338",
+      "url": "https://www.ticketmaster.de/event/3oh3-presents-the-3euroh3-tour-tickets/1118674917?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vPPZfak",
@@ -7672,6 +7712,16 @@
       "url": "https://www.ticketmaster.de/event/andrea-berg-%7C-box-seat-in-the-ticketmaster-suite-tickets/1694930343?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1k_6peay",
+      "name": "The Beatles Universe",
+      "date": "2027-10-30",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/the-beatles-universe-tickets/647582279?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16v-60_8t",
       "name": "KONTRA K - AUS DER ASCHE TOUR 2027 | Box seat",
       "date": "2027-11-02",
@@ -7810,6 +7860,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/disney-in-concert-%7C-box-seat-in-the-ticketmaster-suite-tickets/1427444006?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vOPuNOM",
+      "name": "SOULY - BASSBABY TOUR 2027",
+      "date": "2027-11-27",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.53117",
+      "longitude": "13.45067",
+      "url": "https://www.ticketmaster.de/event/souly-bassbaby-tour-2027-tickets/1825363837?language=en-us"
     },
     {
       "id": "Z698xZC2Z1Az4sZt",
