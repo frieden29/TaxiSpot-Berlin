@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:21:17.656272+00:00",
+  "updatedAt": "2026-12-08T02:07:32.747517+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,36 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vPkv67-",
-      "name": "VOILÀ presents MOONBLOOM: Where Music Meets Magic",
-      "date": "2026-12-07",
-      "time": "19:00:00",
-      "venue": null,
-      "latitude": "52.50814",
-      "longitude": "13.45181",
-      "url": "https://www.ticketmaster.de/event/voila-presents-moonbloom-where-music-meets-magic-tickets/1946047121?language=en-us"
-    },
-    {
-      "id": "LvZ18QLFQhseijZZvsRmM",
-      "name": "WIR ARBEITEN DRAN - Stand-up Comedy Berlin",
-      "date": "2026-12-07",
-      "time": "20:00:00",
-      "venue": "Oblomov Kreuzkoelln",
-      "latitude": "52.49017",
-      "longitude": "13.42611",
-      "url": "https://www.universe.com/events/wir-arbeiten-dran-stand-up-comedy-berlin-tickets-LF359S?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1k0UCF8E",
-      "name": "SPECTRUM CONCERTS BERLIN",
-      "date": "2026-12-07",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.51007",
-      "longitude": "13.36896",
-      "url": "https://www.ticketmaster.de/event/spectrum-concerts-berlin-tickets/936388427?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kfbCA-k",
@@ -230,16 +200,6 @@
       "latitude": "52.50654",
       "longitude": "13.46255",
       "url": "https://www.universe.com/events/tanz-dich-glucklich-friday-night-edition-in-berlin-tickets-BMVFSX?ref=ticketmaster"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_AbD",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2026-12-11",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16ve8-sJe",
@@ -510,16 +470,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-nurnberg-icetigers-%7C-box-seat-tickets/1893380034?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_AbH",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2026-12-18",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v-sjfGw",
@@ -802,16 +752,6 @@
       "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/128510398?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_AbW",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2026-12-25",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16v49eaFU",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2026-12-25",
@@ -1032,16 +972,6 @@
       "url": "https://www.ticketmaster.de/event/kanii-tickets/859603200?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_AbX",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-01-01",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vx_q48w",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-01-02",
@@ -1210,16 +1140,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-schwenninger-wild-wings-%7C-box-seat-tickets/260687933?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_AbT",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-01-08",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vFb_f4N",
@@ -1400,16 +1320,6 @@
       "latitude": "52.53041",
       "longitude": "13.4102",
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-WS4QN7?ref=ticketmaster"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_Z",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-01-15",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vO8eeC6",
@@ -1610,16 +1520,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-straubing-tigers-%7C-box-seat-tickets/568195273?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_v",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-01-22",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v_Zpd8E",
@@ -1892,16 +1792,6 @@
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-1BZT7V?ref=ticketmaster"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_e",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-01-29",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z1k_0Fkak",
       "name": "COMIC STRIP - Show 2027",
       "date": "2027-01-29",
@@ -2072,16 +1962,6 @@
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-3WR48Z?ref=ticketmaster"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_d",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-02-05",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vZgF9jZ",
       "name": "OG LU - Alle Chayas Alle Bitches Tour 2027",
       "date": "2027-02-05",
@@ -2160,6 +2040,16 @@
       "latitude": "52.54511",
       "longitude": "13.36666",
       "url": "https://www.ticketmaster.de/event/sophia-stel-tickets/1404665897?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vOdO-0g",
+      "name": "KURU - WIRE ME THRU EU",
+      "date": "2027-02-08",
+      "time": "20:00:00",
+      "venue": "Kantine am Berghain",
+      "latitude": "52.51098",
+      "longitude": "13.44159",
+      "url": "https://www.ticketmaster.de/event/kuru-wire-me-thru-eu-tickets/1803821935?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v_Sx8ua",
@@ -2312,14 +2202,14 @@
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-7WGBJT?ref=ticketmaster"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_7",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
+      "id": "Z698xZC2Z16vut_NfO",
+      "name": "Ralf Schmitz | Box seat in the Ticketmaster Suite",
       "date": "2027-02-12",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
+      "time": "19:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/ralf-schmitz-%7C-box-seat-in-the-ticketmaster-suite-tickets/1369663520?language=en-us"
     },
     {
       "id": "Z698xZC2Z16eZ9ZVx8",
@@ -2330,16 +2220,6 @@
       "latitude": "52.46438",
       "longitude": "13.43338",
       "url": "https://www.ticketmaster.de/event/lauren-sanderson-come-say-sum-tour-eu-uk-2027-tickets/2017034890?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vut_NfO",
-      "name": "Ralf Schmitz | Box seat in the Ticketmaster Suite",
-      "date": "2027-02-12",
-      "time": "20:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/ralf-schmitz-%7C-box-seat-in-the-ticketmaster-suite-tickets/1369663520?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kaA-_P-",
@@ -2550,16 +2430,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-fischtown-pinguins-%7C-box-seat-tickets/1438369994?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_A",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-02-19",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vbyrKJa",
@@ -2812,16 +2682,6 @@
       "url": "https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-YF7X6L?ref=ticketmaster"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_k",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-02-26",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z1A4G8G4",
       "name": "Hot Chip - A Long Way From Kansas",
       "date": "2027-02-26",
@@ -3060,16 +2920,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/enhypen-%7C-box-seat-in-the-ticketmaster-suite-tickets/881775912?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_6",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-03-05",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1k-fuZ_9",
@@ -3340,16 +3190,6 @@
       "latitude": "52.53117",
       "longitude": "13.45067",
       "url": "https://www.ticketmaster.de/event/disney-on-ice-mickys-magische-momente-tickets/952026869?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_F",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-03-12",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vFUO04Z",
@@ -3652,16 +3492,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/816221839?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_a",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-03-19",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vkepdkb",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-03-19",
@@ -3860,16 +3690,6 @@
       "latitude": "52.46438",
       "longitude": "13.43338",
       "url": "https://www.ticketmaster.de/event/bella-poarch-picnic-at-the-cemetery-tour-tickets/1887934576?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_1",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-03-26",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kAPa9ad",
@@ -4082,16 +3902,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/445121777?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_5",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-04-02",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vOI7pev",
       "name": "Gregor Meyle & Band - Unplugged - Das Wohnzimmerkonzert",
       "date": "2027-04-02",
@@ -4282,16 +4092,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1202299191?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_G",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-04-09",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z1k4Y0oqM",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-09",
@@ -4480,16 +4280,6 @@
       "latitude": "52.50152",
       "longitude": "13.38175",
       "url": "https://www.ticketmaster.de/event/morgan-jay-la-dolce-vita-tour-tickets/70288773?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_u",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-04-16",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vZyQou3",
@@ -4792,16 +4582,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/879755914?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_C",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-04-23",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z1kP8ZaAN",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-23",
@@ -5002,16 +4782,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/864387581?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_2",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-04-30",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vvok_Fx",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-30",
@@ -5112,6 +4882,16 @@
       "url": "https://www.ticketmaster.de/event/lea-sieben-monde-arena-tour-2027-%7C-box-seat-tickets/629782938?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16v4aaZjf",
+      "name": "SPECTRUM CONCERTS BERLIN",
+      "date": "2027-05-04",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.51007",
+      "longitude": "13.36896",
+      "url": "https://www.ticketmaster.de/event/spectrum-concerts-berlin-tickets/1549240714?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vqJPz_V",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-05-05",
@@ -5190,16 +4970,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/roland-kaiser-arena-tour-2027-%7C-logen-seat-tickets/1539379279?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_8",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-05-07",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kGAPIQA",
@@ -5442,16 +5212,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1612188460?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_o",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-05-14",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z1k0k37Gs",
       "name": "ABBAMANIA: 50 JAHRE THANK YOU FOR THE MUSIC| Box-Seat",
       "date": "2027-05-14",
@@ -5662,16 +5422,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/918931680?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_3",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-05-21",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vee4PqJ",
       "name": "Greta Van Fleet - Into The Beginning | Logen-Seat",
       "date": "2027-05-21",
@@ -5862,6 +5612,16 @@
       "url": "https://www.ticketmaster.de/event/allie-sherlock-now-ive-said-it-tour-tickets/1921876293?language=en-us"
     },
     {
+      "id": "LvZ18Qs1N0bkLFCEO_H12",
+      "name": "Alina Friederichs - FETT - Lesetour 2027",
+      "date": "2027-05-25",
+      "time": "20:00:00",
+      "venue": "Colosseum",
+      "latitude": "52.54782",
+      "longitude": "13.41212",
+      "url": "https://www.universe.com/events/alina-friederichs-fett-lesetour-2027-tickets-VRMT5J?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vje33_g",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-05-26",
@@ -5910,16 +5670,6 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1854093086?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_K",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-05-28",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vpo-zF-",
@@ -6082,16 +5832,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/217670454?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_f",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-06-04",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vfg8-rf",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-04",
@@ -6180,16 +5920,6 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1644185999?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_4",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-06-11",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kOvoVuw",
@@ -6332,16 +6062,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1163200588?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_p",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-06-18",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16v397k47",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-18",
@@ -6452,6 +6172,16 @@
       "url": "https://www.ticketmaster.de/event/the-jack-wharff-band-the-coming-home-world-tour-2027-tickets/1511458835?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kbMf84s",
+      "name": "SPECTRUM CONCERTS BERLIN II.",
+      "date": "2027-06-23",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.51007",
+      "longitude": "13.36896",
+      "url": "https://www.ticketmaster.de/event/spectrum-concerts-berlin-ii-tickets/637510571?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1kvFj8-3",
       "name": "Pierce The Veil - Europe 2027",
       "date": "2027-06-23",
@@ -6480,16 +6210,6 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1818073078?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_9",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-06-25",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kxd7a_J",
@@ -6622,16 +6342,6 @@
       "url": "https://www.ticketmaster.de/event/harry-styles-together-together-tickets/274494334?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_b",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-07-02",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16eZOFIqN",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-07-02",
@@ -6720,16 +6430,6 @@
       "latitude": "52.48256",
       "longitude": "13.38896",
       "url": "https://www.ticketmaster.de/event/harry-styles-together-together-tickets/960442259?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A__",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-07-09",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vA4OfxZ",
@@ -6822,16 +6522,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/43354090?language=en-us"
     },
     {
-      "id": "LvZ18QRsNPPRVO5Bl_A_Q",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-07-16",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z16vOfCFAz",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-07-16",
@@ -6920,16 +6610,6 @@
       "latitude": "52.5127",
       "longitude": "13.39209",
       "url": "https://www.ticketmaster.de/event/early-bird--young-euro-classic-2027-%7C-23072027-tickets/271984759?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_h",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-07-23",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v8k3pGf",
@@ -7060,16 +6740,6 @@
       "latitude": "52.5127",
       "longitude": "13.39209",
       "url": "https://www.ticketmaster.de/event/early-bird--young-euro-classic-2027-%7C-30072027-tickets/429650616?language=en-us"
-    },
-    {
-      "id": "LvZ18QRsNPPRVO5Bl_A_j",
-      "name": "Comedy in an Art Gallery (Mitte) - Friday 8pm",
-      "date": "2027-07-30",
-      "time": "20:00:00",
-      "venue": "Tor218 Artlab",
-      "latitude": "52.52754",
-      "longitude": "13.38943",
-      "url": "https://www.universe.com/events/comedy-in-an-art-gallery-mitte-friday-8pm-tickets-Q8YVX9?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vp6G97Z",
@@ -7280,6 +6950,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1042544577?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vZfQ9G3",
+      "name": "David Kushner - World Tour",
+      "date": "2027-08-12",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.48684",
+      "longitude": "13.42145",
+      "url": "https://www.ticketmaster.de/event/david-kushner-world-tour-tickets/1014697312?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vFNfsxZ",
@@ -7822,6 +7502,16 @@
       "url": "https://www.ticketmaster.de/event/serdar-somuncu-hassias-er-ist-wieder-da-tickets/1866630867?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kbgOYrv",
+      "name": "SPECTRUM CONCERTS BERLIN III.",
+      "date": "2027-10-10",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.51007",
+      "longitude": "13.36896",
+      "url": "https://www.ticketmaster.de/event/spectrum-concerts-berlin-iii-tickets/635830781?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1kA3Q7vf",
       "name": "SYNTHONY - EUROPE TOUR 2026 | Box-Seat",
       "date": "2027-10-11",
@@ -7992,6 +7682,16 @@
       "url": "https://www.ticketmaster.de/event/kontra-k-aus-der-asche-tour-2027-%7C-box-seat-tickets/1847919429?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16va0bxap",
+      "name": "SPECTRUM CONCERTS BERLIN IV.",
+      "date": "2027-11-02",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.51007",
+      "longitude": "13.36896",
+      "url": "https://www.ticketmaster.de/event/spectrum-concerts-berlin-iv-tickets/1264622256?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1k_KFPf4",
       "name": "KONTRA K - AUS DER ASCHE TOUR 2027 | Box seat",
       "date": "2027-11-03",
@@ -8150,6 +7850,16 @@
       "latitude": "52.48461",
       "longitude": "13.3914",
       "url": "https://www.ticketmaster.de/event/kitschkrieg-kitschkrieg-live-tickets/1528286149?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kF9b_Zv",
+      "name": "40 JAHRE SPECTRUM CONCERTS BERLIN 1988-2028",
+      "date": "2028-01-22",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.51007",
+      "longitude": "13.36896",
+      "url": "https://www.ticketmaster.de/event/40-jahre-spectrum-concerts-berlin-1988-2028-tickets/217619001?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kOeZwOo",
