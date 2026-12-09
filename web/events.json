@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:36:19.244588+00:00",
+  "updatedAt": "2026-12-09T11:32:04.778419+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,46 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1kfbCA-k",
-      "name": "BAP | Box seat in the Ticketmaster Suite",
-      "date": "2026-12-08",
-      "time": "19:30:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/bap-%7C-box-seat-in-the-ticketmaster-suite-tickets/518385846?language=en-us"
-    },
-    {
-      "id": "LvZ18QxiaY5gHC8ZvDxHo",
-      "name": "Lachkater Die Stand Up Comedy Show",
-      "date": "2026-12-08",
-      "time": "20:00:00",
-      "venue": "Al Hamra",
-      "latitude": "52.54291",
-      "longitude": "13.42071",
-      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16v3Af7C7",
-      "name": "Saam Sultan - Seraphim Tour",
-      "date": "2026-12-08",
-      "time": "20:00:00",
-      "venue": "LARK",
-      "latitude": "52.51314",
-      "longitude": "13.4228",
-      "url": "https://www.ticketmaster.de/event/saam-sultan-seraphim-tour-tickets/1485504384?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vp3bY76",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-08",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1592630107?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v4VxvOd",
@@ -1052,6 +1012,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/867929798?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEy8y",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-01-05",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k-t_fbM",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-01-06",
@@ -1252,6 +1222,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/6557164?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEy8B",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-01-12",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vqO80Fp",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-01-13",
@@ -1382,6 +1362,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1202504444?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vuPvopb",
+      "name": "James McCann - Live and in the Flesh",
+      "date": "2027-01-16",
+      "time": "20:00:00",
+      "venue": "Anna Spree",
+      "latitude": "52.51986",
+      "longitude": "13.32693",
+      "url": "https://www.ticketmaster.de/event/james-mccann-live-and-in-the-flesh-tickets/1365051598?language=en-us"
+    },
+    {
       "id": "LvZ18QmRUwU3mtxaaNqiK",
       "name": "Darkest Thoughts — Improvised English Stand-Up Comedy Game-Show in Berlin",
       "date": "2027-01-16",
@@ -1450,6 +1440,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1706763818?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEy8D",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-01-19",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vGgAoqO",
@@ -1692,6 +1692,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1732029759?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEy8H",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-01-26",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vCeZee9",
       "name": "aespa LIVE TOUR – SYNK : COMPLæXITY – in BERLIN | Premium Packages",
       "date": "2027-01-26",
@@ -1860,6 +1870,16 @@
       "latitude": "52.50814",
       "longitude": "13.45181",
       "url": "https://www.ticketmaster.de/event/she-wants-revenge-europe-2027-tickets/120078064?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEy8W",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-02-02",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v0_oPqJ",
@@ -2080,6 +2100,16 @@
       "latitude": "52.47697",
       "longitude": "13.43919",
       "url": "https://www.universe.com/events/la-sonora-santanera-berlin-tickets-SX26YQ?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEy8X",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-02-09",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vqJ7OPz",
@@ -2320,6 +2350,16 @@
       "latitude": "52.48461",
       "longitude": "13.3915",
       "url": "https://www.ticketmaster.de/event/dagny-europe-2027-tickets/21792234?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEy8T",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-02-16",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vFs4Fob",
@@ -2592,6 +2632,16 @@
       "url": "https://www.ticketmaster.de/event/blind-dates-by-emmvee-tickets/162539352?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEyoZ",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-02-23",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16v337Vjb",
       "name": "Django Django - Doveland Tour 2027",
       "date": "2027-02-23",
@@ -2822,6 +2872,16 @@
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-lowen-frankfurt-%7C-box-seat-tickets/1526476585?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEyov",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-03-02",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vaUCpod",
       "name": "Emeli Sandé - Celebrating 15 Years Of ‘Our Version Of Events’",
       "date": "2027-03-02",
@@ -2940,6 +3000,16 @@
       "latitude": "52.48684",
       "longitude": "13.42145",
       "url": "https://www.ticketmaster.de/event/la-roux-old-flames-tour-2027-tickets/87882152?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kf9QKob",
+      "name": "Elisa - Europe 2027",
+      "date": "2027-03-05",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.46438",
+      "longitude": "13.43338",
+      "url": "https://www.ticketmaster.de/event/elisa-europe-2027-tickets/517693458?language=en-us"
     },
     {
       "id": "LvZ18QPITODlBe27RyIQ6",
@@ -3070,6 +3140,16 @@
       "latitude": "52.50512",
       "longitude": "13.44341",
       "url": "https://www.ticketmaster.de/event/c2c-country-to-country-06-07032027-tickets/683734226?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEyoe",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-03-09",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16voPx9Po",
@@ -3402,6 +3482,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1735828937?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEyod",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-03-16",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vZ8Cbk7",
       "name": "Loreena McKennitt: The Mask and Mirror - 30th Anniversary Tour",
       "date": "2027-03-16",
@@ -3622,6 +3712,16 @@
       "url": "https://www.ticketmaster.de/event/nessa-barrett-the-tough-love-tour-tickets/1825941755?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEyo7",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-03-23",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1kjskZv4",
       "name": "RAED - POV: Ladi geht auf Tour | Premium Package",
       "date": "2027-03-23",
@@ -3810,6 +3910,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1591715697?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEyoA",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-03-30",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1koJAAOO",
@@ -4022,6 +4132,16 @@
       "url": "https://www.ticketmaster.de/event/rip-magic-tickets/292944797?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEyok",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-04-06",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1kFYOUO6",
       "name": "Charlotte Sands: Satellite Tour UK & EUROPE 2027 - BERLIN",
       "date": "2027-04-06",
@@ -4200,6 +4320,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/60162987?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEyo6",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-04-13",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1k7A8ta0",
@@ -4492,6 +4622,16 @@
       "url": "https://www.ticketmaster.de/event/current-swell-tickets/179854854?language=en-us"
     },
     {
+      "id": "LvZ18Qs0ipK9lUSSxEyoF",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-04-20",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vopOa4o",
       "name": "Simple Minds - European Tour - Live 2027 | Box seat Ticketmaster Suite",
       "date": "2027-04-21",
@@ -4710,6 +4850,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1014098089?language=en-us"
+    },
+    {
+      "id": "LvZ18Qs0ipK9lUSSxEyoa",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2027-04-27",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v8zjSP8",
@@ -5870,6 +6020,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1674102110?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1k8a4sbN",
+      "name": "Iliza Shlesinger: Free Nights and Weekends",
+      "date": "2027-06-05",
+      "time": "19:00:00",
+      "venue": null,
+      "latitude": "52.52076",
+      "longitude": "13.38837",
+      "url": "https://www.ticketmaster.de/event/iliza-shlesinger-free-nights-and-weekends-tickets/409571623?language=en-us"
     },
     {
       "id": "Z698xZC2Z16ve7A9q-",
@@ -7880,6 +8040,26 @@
       "latitude": "52.54634",
       "longitude": "13.40574",
       "url": "https://www.ticketmaster.de/event/makko-liebe--hass-tour-2027-tickets/38571029?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vqd8aPz",
+      "name": "Ulle & Rick - Live auf Tour 2027",
+      "date": "2027-12-15",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.50127",
+      "longitude": "13.34793",
+      "url": "https://www.ticketmaster.de/event/ulle--rick-live-auf-tour-2027-tickets/1743409978?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v0y-9jK",
+      "name": "Ulle & Rick | Collector Card",
+      "date": "2027-12-15",
+      "time": null,
+      "venue": null,
+      "latitude": "52.524",
+      "longitude": "13.32796",
+      "url": "https://www.ticketmaster.de/event/ulle--rick-%7C-collector-card-tickets/1939857713?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vJK-7vF",
