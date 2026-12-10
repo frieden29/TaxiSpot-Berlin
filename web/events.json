@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:32:04.778419+00:00",
+  "updatedAt": "2026-12-10T03:11:11.895596+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,66 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16v4VxvOd",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-09",
-      "time": "18:30:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1574881803?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kuw_aQe",
-      "name": "Eisbären Berlin - Iserlohn Roosters | Box-Seat",
-      "date": "2026-12-09",
-      "time": "19:30:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/eisbaren-berlin-iserlohn-roosters-%7C-box-seat-tickets/372649682?language=en-us"
-    },
-    {
-      "id": "LvZ18QxkY2DCiXZZvGjxP",
-      "name": "Saying the Wrong Thing — English Stand-up Comedy in Berlin",
-      "date": "2026-12-09",
-      "time": "20:00:00",
-      "venue": "The Wall Comedy",
-      "latitude": "52.51092",
-      "longitude": "13.46134",
-      "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1kPeOkOA",
-      "name": "JOHNO37 - Tour 2026",
-      "date": "2026-12-09",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.46438",
-      "longitude": "13.43338",
-      "url": "https://www.ticketmaster.de/event/johno37-tour-2026-tickets/942806805?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1ka6u47V",
-      "name": "Haaland936 - SAN TOUR | Premium Package",
-      "date": "2026-12-09",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.46438",
-      "longitude": "13.43338",
-      "url": "https://www.ticketmaster.de/event/haaland936-san-tour-%7C-premium-package-tickets/247355134?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vxK46rk",
-      "name": "JOHNO37 - Tour 2026 | Premium Upgrade (no Ticket included)",
-      "date": "2026-12-09",
-      "time": null,
-      "venue": null,
-      "latitude": "52.46438",
-      "longitude": "13.43338",
-      "url": "https://www.ticketmaster.de/event/johno37-tour-2026-%7C-premium-upgrade-no-ticket-included--tickets/1893547786?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vvJQk0k",
@@ -642,6 +582,16 @@
       "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/565951552?language=en-us"
     },
     {
+      "id": "LvZ18Qs0Rpwh5dS1RgTA6",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2026-12-22",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vxkZz89",
       "name": "Alba Berlin vs. Slavia Prag | Logen-Seat",
       "date": "2026-12-22",
@@ -862,6 +812,16 @@
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-augsburger-panther-%7C-box-seat-tickets/1132374087?language=en-us"
     },
     {
+      "id": "LvZ18Qs0Rpwh5dS1RgTAF",
+      "name": "Lachkater Die Stand Up Comedy Show",
+      "date": "2026-12-29",
+      "time": "20:00:00",
+      "venue": "Al Hamra",
+      "latitude": "52.54291",
+      "longitude": "13.42071",
+      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16v_Ke7Z-",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2026-12-30",
@@ -960,6 +920,16 @@
       "latitude": "52.53041",
       "longitude": "13.4102",
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-3CZP0W?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTh",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-01-02",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vJ8qxZE",
@@ -1150,6 +1120,16 @@
       "latitude": "52.53041",
       "longitude": "13.4102",
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-DRX615?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTj",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-01-09",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kOdQZug",
@@ -1350,6 +1330,16 @@
       "latitude": "52.53041",
       "longitude": "13.4102",
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-T3GW82?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTq",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-01-16",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vFef7o7",
@@ -1602,6 +1592,16 @@
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-ZHV78D?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTr",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-01-23",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16voS7Ojf",
       "name": "Jan Böhmermann | Box Seat",
       "date": "2027-01-23",
@@ -1832,6 +1832,16 @@
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-LNFZHS?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTL",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-01-30",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16v8tZ0jP",
       "name": "Stephen Lynch: The Me Tour",
       "date": "2027-01-30",
@@ -2010,6 +2020,16 @@
       "latitude": "52.52601",
       "longitude": "13.39366",
       "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTO",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-02-06",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v8J0e4Y",
@@ -2272,6 +2292,16 @@
       "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tT-",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-02-13",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k4Nu80K",
       "name": "Martin Rütter | Logen-Seat",
       "date": "2027-02-13",
@@ -2510,6 +2540,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/90s-super-show-%7C-box-seat-in-the-ticketmaster-suite-tickets/210563857?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTx",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-02-20",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16eZpAUok",
@@ -2782,6 +2822,16 @@
       "url": "https://www.ticketmaster.de/event/monster-jam-tickets/808439299?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1k4_e94s",
+      "name": "Unlimited Wrestling Underground #11",
+      "date": "2027-02-27",
+      "time": "18:00:00",
+      "venue": "The Cube auf dem SRH Campus",
+      "latitude": "52.47498",
+      "longitude": "13.45752",
+      "url": "https://www.ticketmaster.de/event/unlimited-wrestling-underground-11-tickets/559097571?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vOxA98K",
       "name": "Monster Jam | Box seat in the Ticketmaster Suite",
       "date": "2027-02-27",
@@ -2800,6 +2850,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/monster-jam-tickets/326510296?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTN",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-02-27",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vjf8O_9",
@@ -3050,6 +3110,16 @@
       "latitude": "52.50816",
       "longitude": "13.32827",
       "url": "https://www.ticketmaster.de/event/bobby--max-der-mythos-des-goldenen-drachen-i-live-horspiel-tickets/1171475034?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tT0",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-03-06",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v4IZgoN",
@@ -3382,6 +3452,16 @@
       "url": "https://www.ticketmaster.de/event/disney-on-ice-mickys-magische-momente-tickets/1443229796?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTP",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-03-13",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16v7S_MAy",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-03-13",
@@ -3632,6 +3712,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1184390159?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTJ",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-03-20",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k0xQovs",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-03-20",
@@ -3830,6 +3920,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1287608710?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTE",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-03-27",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vF88Nxd",
@@ -4122,6 +4222,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/299565868?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtg9ie_vzQ5PR",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-04-04",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k13P7r9",
       "name": "RIP Magic",
       "date": "2027-04-05",
@@ -4280,6 +4390,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/59539610?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTt",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-04-10",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kkFP_qk",
@@ -4480,6 +4600,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/39078713?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTn",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-04-17",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16eZsGFjv",
@@ -4802,6 +4932,16 @@
       "url": "https://www.ticketmaster.de/event/der-herr-der-ringe--die-zwei-turme-%7C-logen-seat-tickets/1173944632?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTl",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-04-24",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "LvZ18QNatPF7gdZZz5Ar6",
       "name": "Moritz Hohl - Musst du wissen",
       "date": "2027-04-24",
@@ -4980,6 +5120,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/2052637925?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTi",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-05-01",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1ASp_ZY",
@@ -5170,6 +5320,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1824865288?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTc",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-05-08",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vOguba3",
@@ -5442,6 +5602,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/866412729?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTm",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-05-15",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16v788bPK",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-05-15",
@@ -5592,6 +5762,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/918931680?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vPx4EOJ",
+      "name": "Morad // EU/UK TOUR 2027",
+      "date": "2027-05-21",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.53117",
+      "longitude": "13.45067",
+      "url": "https://www.ticketmaster.de/event/morad-eu-uk-tour-2027-tickets/1962567826?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vee4PqJ",
       "name": "Greta Van Fleet - Into The Beginning | Logen-Seat",
       "date": "2027-05-21",
@@ -5722,6 +5902,16 @@
       "url": "https://www.ticketmaster.de/event/night-of-the-jumps-freestyle-mx-world-championship-%7C-premium-package-tickets/132675699?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTR",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-05-22",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vOFG089",
       "name": "Jamie Fine - Euro Trip Tour",
       "date": "2027-05-22",
@@ -5770,6 +5960,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/144668138?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vZ6087k",
+      "name": "MANIFEST | Box seat in the Ticketmaster Suite",
+      "date": "2027-05-23",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/manifest-%7C-box-seat-in-the-ticketmaster-suite-tickets/1007910106?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v0--U1K",
@@ -5890,6 +6090,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/68101118?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTY",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-05-29",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vee-dpA",
@@ -6032,6 +6242,16 @@
       "url": "https://www.ticketmaster.de/event/iliza-shlesinger-free-nights-and-weekends-tickets/409571623?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTs",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-06-05",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16ve7A9q-",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-05",
@@ -6152,6 +6372,16 @@
       "url": "https://www.ticketmaster.de/event/6k-united-wir-lassen-dich-nicht-allein-%7C-box-seat-tickets/35803790?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTw",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-06-12",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1kvwab73",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-12",
@@ -6250,6 +6480,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1965014246?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtzAPUZarV-D-",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-06-17",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vANFZpF",
@@ -6442,6 +6682,16 @@
       "url": "https://www.ticketmaster.de/event/paul-kalkbrenner-tickets/1306700788?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTV",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-06-26",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16ee_G3o-",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-06-26",
@@ -6572,6 +6822,16 @@
       "url": "https://www.ticketmaster.de/event/harry-styles-together-together-tickets/166936678?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTg",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-07-03",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k1378GP",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-07-03",
@@ -6672,6 +6932,16 @@
       "url": "https://www.ticketmaster.de/event/harry-styles-together-together-tickets/1607500198?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTU",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-07-10",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vofbfG3",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-07-10",
@@ -6762,6 +7032,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/655522109?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTM",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-07-17",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1k7ZqZ_k",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-07-17",
@@ -6832,6 +7112,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/806583424?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kp87oZJ",
+      "name": "Oktagon 110 | Box seat in the Ticketmaster Suite",
+      "date": "2027-07-24",
+      "time": "18:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/oktagon-110-%7C-box-seat-in-the-ticketmaster-suite-tickets/590111026?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16v3F0_P7",
       "name": "Early Bird – Young Euro Classic 2027 | 24.07.2027",
       "date": "2027-07-24",
@@ -6840,6 +7130,16 @@
       "latitude": "52.5127",
       "longitude": "13.39209",
       "url": "https://www.ticketmaster.de/event/early-bird--young-euro-classic-2027-%7C-24072027-tickets/1488919944?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTz",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-07-24",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kGS-OuN",
@@ -6972,6 +7272,16 @@
       "url": "https://www.ticketmaster.de/event/early-bird--young-euro-classic-2027-%7C-31072027-tickets/1524235117?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTy",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-07-31",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vuPvy0y",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-07-31",
@@ -7092,6 +7402,16 @@
       "url": "https://www.ticketmaster.de/event/early-bird--young-euro-classic-2027-%7C-07082027-tickets/929430898?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTB",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-08-07",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vbPOb_Y",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-08-07",
@@ -7182,6 +7502,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1834967829?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTD",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-08-14",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16v0S-Kp_",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-08-14",
@@ -7240,6 +7570,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/158827009?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTH",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-08-21",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kpKO3vA",
@@ -7332,6 +7672,16 @@
       "url": "https://www.universe.com/events/brews-cruise-vol-3-usa-cruise-tickets-D2ZTVF?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTW",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-08-28",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vu-3_3b",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-08-28",
@@ -7382,6 +7732,16 @@
       "url": "https://www.universe.com/events/brews-cruise-vol-6-closing-cruise-tickets-RKWPDT?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6tTX",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-09-04",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1kjUopva",
       "name": "Midnight Generation - Rooted Tour 2027",
       "date": "2027-09-06",
@@ -7400,6 +7760,16 @@
       "latitude": "52.52088",
       "longitude": "13.38705",
       "url": "https://www.universe.com/events/udo-lindenberg-fantour-berlin-tickets-2XGVTL?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6tTT",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-09-11",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v1o0z8V",
@@ -7480,6 +7850,16 @@
       "latitude": "52.46362",
       "longitude": "13.53411",
       "url": "https://www.ticketmaster.de/event/element-of-crime-sommer-2027-tickets/1090586621?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZZ",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-09-18",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16evUGNxb",
@@ -7592,6 +7972,16 @@
       "url": "https://www.ticketmaster.de/event/mamma-mia-das-original-musical-tickets/876293313?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZv",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-09-25",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vGJPO7K",
       "name": "MAMMA MIA! - Das Original-Musical",
       "date": "2027-09-25",
@@ -7652,6 +8042,16 @@
       "url": "https://www.universe.com/events/depeche-mode-fantour-berlin-tickets-2CJ4V1?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZe",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-10-02",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vZIuMPK",
       "name": "JEAN-MICHEL JARRE - OXYGENE & BEYOND TOUR | Box seat",
       "date": "2027-10-02",
@@ -7690,6 +8090,16 @@
       "latitude": "52.49202",
       "longitude": "13.38853",
       "url": "https://www.universe.com/events/maximilian-lorenz-es-ist-kompliziert-tickets-J5NG49?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZd",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-10-09",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v-JbY-E",
@@ -7750,6 +8160,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/jay-shetty-2027-%7C-box-seat-in-the-ticketmaster-suite-tickets/1422863924?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZ7",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-10-16",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vAPvsoI",
@@ -7822,6 +8242,16 @@
       "url": "https://www.ticketmaster.de/event/luke-kidgell-live-in-europe-tickets/361256612?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZA",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-10-23",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vu_oxoy",
       "name": "NENA - Alles ist gut - Tour 2027 | Box seat",
       "date": "2027-10-23",
@@ -7830,6 +8260,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/nena-alles-ist-gut-tour-2027-%7C-box-seat-tickets/1359462479?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16ve98k14",
+      "name": "A Symphonic Tribute to Michael Jackson | Box seat",
+      "date": "2027-10-25",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/a-symphonic-tribute-to-michael-jackson-%7C-box-seat-tickets/1097406295?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vObA_Zt",
@@ -7860,6 +8300,16 @@
       "latitude": "52.52597",
       "longitude": "13.36805",
       "url": "https://www.universe.com/events/roland-tour-auf-den-spuren-von-roland-kaiser-tickets-M0K68C?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZk",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-10-30",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vQf0Yud",
@@ -7910,6 +8360,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/kontra-k-aus-der-asche-tour-2027-%7C-box-seat-tickets/653225515?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZ6",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-11-06",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v19Ob-F",
@@ -7982,6 +8442,16 @@
       "url": "https://www.ticketmaster.de/event/die-schlagernacht-des-jahres-%7C-box-seat-tickets/521522406?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZF",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-11-13",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1kx9bK7y",
       "name": "TSOKOS 3.0 live in Berlin | Box seat",
       "date": "2027-11-18",
@@ -8000,6 +8470,16 @@
       "latitude": "52.50738",
       "longitude": "13.37218",
       "url": "https://www.ticketmaster.de/event/samuel-sibilski-platzhirsch-tickets/637296278?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZa",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-11-20",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v4-oN06",
@@ -8022,6 +8502,16 @@
       "url": "https://www.ticketmaster.de/event/disney-in-concert-%7C-box-seat-in-the-ticketmaster-suite-tickets/1427444006?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZ1",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-11-27",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vOPuNOM",
       "name": "SOULY - BASSBABY TOUR 2027",
       "date": "2027-11-27",
@@ -8032,6 +8522,16 @@
       "url": "https://www.ticketmaster.de/event/souly-bassbaby-tour-2027-tickets/1825363837?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZ5",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-12-04",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z1Az4sZt",
       "name": "makko - LIEBE > HASS TOUR 2027",
       "date": "2027-12-10",
@@ -8040,6 +8540,16 @@
       "latitude": "52.54634",
       "longitude": "13.40574",
       "url": "https://www.ticketmaster.de/event/makko-liebe--hass-tour-2027-tickets/38571029?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNNtyFu-TBW6nZG",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-12-11",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vqd8aPz",
@@ -8062,6 +8572,16 @@
       "url": "https://www.ticketmaster.de/event/ulle--rick-%7C-collector-card-tickets/1939857713?language=en-us"
     },
     {
+      "id": "LvZ18QiNNtyFu-TBW6nZu",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-12-18",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vJK-7vF",
       "name": "Genetikk - Live 2027 | Premium Package",
       "date": "2027-12-19",
@@ -8070,6 +8590,16 @@
       "latitude": "52.48684",
       "longitude": "13.42145",
       "url": "https://www.ticketmaster.de/event/genetikk-live-2027-%7C-premium-package-tickets/1993844048?language=en-us"
+    },
+    {
+      "id": "LvZ18QiNPi9knP62SejBp",
+      "name": "Sinatra Night Berlin",
+      "date": "2027-12-25",
+      "time": "19:30:00",
+      "venue": null,
+      "latitude": "52.50482",
+      "longitude": "13.33901",
+      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vG-1oAM",
@@ -8150,6 +8680,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/carolin-kebekus-inferna-live-2028-%7C-box-seat-tickets/1278986015?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vbpQboN",
+      "name": "80s Super Show | Box seat",
+      "date": "2028-02-19",
+      "time": "18:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/80s-super-show-%7C-box-seat-tickets/1616698463?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v4VvA0Z",
