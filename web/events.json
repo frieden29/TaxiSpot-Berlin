@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:11:11.895596+00:00",
+  "updatedAt": "2026-12-10T22:53:36.981731+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,26 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16vvJQk0k",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-10",
-      "time": "18:30:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1066686906?language=en-us"
-    },
-    {
-      "id": "LvZ18QOUpUDJZ08vOacBy",
-      "name": "Laughs, Pizza & Shots – English Comedy Night in the Heart of Berlin!",
-      "date": "2026-12-10",
-      "time": "19:00:00",
-      "venue": "Cosmic Comedy Club",
-      "latitude": "52.53041",
-      "longitude": "13.4102",
-      "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-2HFD6Z?ref=ticketmaster"
-    },
-    {
       "id": "Z698xZC2Z1kObazGw",
       "name": "Phoebe Bridgers - The Lost Tour | Box seat",
       "date": "2026-12-10",
@@ -50,16 +30,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/phoebe-bridgers-the-lost-tour-%7C-box-seat-tickets/818278332?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kk4vd_0",
-      "name": "Murda - UZAY TOUR",
-      "date": "2026-12-10",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.48684",
-      "longitude": "13.42145",
-      "url": "https://www.ticketmaster.de/event/murda-uzay-tour-tickets/195043664?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vFYpFoK",
@@ -580,16 +550,6 @@
       "latitude": "52.50738",
       "longitude": "13.37218",
       "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/565951552?language=en-us"
-    },
-    {
-      "id": "LvZ18Qs0Rpwh5dS1RgTA6",
-      "name": "Lachkater Die Stand Up Comedy Show",
-      "date": "2026-12-22",
-      "time": "20:00:00",
-      "venue": "Al Hamra",
-      "latitude": "52.54291",
-      "longitude": "13.42071",
-      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vxkZz89",
@@ -3390,6 +3350,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/xavier-naidoo-live-2027-%7C-premium-packages-tickets/438046023?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kAavv0g",
+      "name": "Xavier´s VIP Soundcheck Package (kein Ticket enthalten)",
+      "date": "2027-03-12",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/xaviers-vip-soundcheck-package-kein-ticket-enthalten--tickets/149041935?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kvxAk03",
