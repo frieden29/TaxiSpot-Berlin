@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:53:36.981731+00:00",
+  "updatedAt": "2026-12-11T15:14:20.128010+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,26 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1kObazGw",
-      "name": "Phoebe Bridgers - The Lost Tour | Box seat",
-      "date": "2026-12-10",
-      "time": "20:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/phoebe-bridgers-the-lost-tour-%7C-box-seat-tickets/818278332?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vFYpFoK",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-11",
-      "time": "15:30:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/1230588453?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vbw4Vje",
@@ -8062,6 +8042,16 @@
       "url": "https://www.universe.com/events/maximilian-lorenz-es-ist-kompliziert-tickets-J5NG49?ref=ticketmaster"
     },
     {
+      "id": "Z698xZC2Z1k-3o-GK",
+      "name": "TOM TWERS - Mein Herz Kriegst Du Nicht - Tour 2027",
+      "date": "2027-10-08",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.48684",
+      "longitude": "13.42145",
+      "url": "https://www.ticketmaster.de/event/tom-twers-mein-herz-kriegst-du-nicht-tour-2027-tickets/852461313?language=en-us"
+    },
+    {
       "id": "LvZ18QiNNtyFu-TBW6nZd",
       "name": "Sinatra Night Berlin",
       "date": "2027-10-09",
@@ -8382,6 +8372,16 @@
       "url": "https://www.ticketmaster.de/event/till-reiners-das-ist-alles-teil-der-arena-show-%7C-logen-seat-tickets/614021175?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vkFPfOV",
+      "name": "Clemens Brock - “Der Vadda“ Früher war alles besser, oder?",
+      "date": "2027-11-08",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.52076",
+      "longitude": "13.38837",
+      "url": "https://www.ticketmaster.de/event/clemens-brock-der-vadda-fruher-war-alles-besser-oder--tickets/1188954834?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vP4uZOa",
       "name": "Let´s Dance | Box seat in the Ticketmaster Suite",
       "date": "2027-11-10",
@@ -8572,16 +8572,6 @@
       "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16vG-1oAM",
-      "name": "NIMO: Home Sweet Home Arena Tour 2026",
-      "date": "2027-12-31",
-      "time": null,
-      "venue": null,
-      "latitude": "52.53117",
-      "longitude": "13.45067",
-      "url": "https://www.ticketmaster.de/event/nimo-home-sweet-home-arena-tour-2026-tickets/1321291177?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z16vfI1kAa",
       "name": "KITSCHKRIEG - KITSCHKRIEG LIVE",
       "date": "2027-12-31",
@@ -8700,6 +8690,16 @@
       "latitude": "52.52076",
       "longitude": "13.38837",
       "url": "https://www.ticketmaster.de/event/jan-preuss--v-erzieher--jetzt-wird-aufgeraumt-tickets/88250907?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vG-1oAM",
+      "name": "NIMO: Home Sweet Home Arena Tour 2026",
+      "date": "2028-12-31",
+      "time": null,
+      "venue": null,
+      "latitude": "52.53117",
+      "longitude": "13.45067",
+      "url": "https://www.ticketmaster.de/event/nimo-home-sweet-home-arena-tour-2026-tickets/1321291177?language=en-us"
     }
   ]
 }
