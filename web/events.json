@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:40:12.555665+00:00",
+  "updatedAt": "2026-12-13T04:32:31.178418+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,76 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1kfPG7jb",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-12",
-      "time": "11:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/525304718?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kjw4Yb4",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-12",
-      "time": "14:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/732570615?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kPFCF0z",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-12",
-      "time": "16:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/948388938?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16ee70zJ6",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-12",
-      "time": "17:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/2084938987?language=en-us"
-    },
-    {
-      "id": "LvZ18QOshreaEDOvODUF6",
-      "name": "Laughs, Pizza & Shots – English Comedy Night in the Heart of Berlin!",
-      "date": "2026-12-12",
-      "time": "19:00:00",
-      "venue": "Cosmic Comedy Club",
-      "latitude": "52.53041",
-      "longitude": "13.4102",
-      "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-BQHD5Y?ref=ticketmaster"
-    },
-    {
-      "id": "LvZ18Q34E1_wFqZZvlNAx",
-      "name": "Sinatra Night Berlin",
-      "date": "2026-12-12",
-      "time": "19:30:00",
-      "venue": null,
-      "latitude": "52.50482",
-      "longitude": "13.33901",
-      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16v89uSa3",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-12",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1417373252?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v0YJdAo",
