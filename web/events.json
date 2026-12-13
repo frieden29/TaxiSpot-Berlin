@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:32:31.178418+00:00",
+  "updatedAt": "2026-12-13T21:44:56.246071+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,46 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16v0YJdAo",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-13",
-      "time": "11:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/1930983151?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vZyZk7w",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-13",
-      "time": "13:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1039006132?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k-xO816",
-      "name": "!K7 pres. DJ-Kicks - All Day",
-      "date": "2026-12-13",
-      "time": "13:00:00",
-      "venue": "Haus der Visionäre",
-      "latitude": "52.49606",
-      "longitude": "13.45396",
-      "url": "https://www.ticketmaster.de/event/k7-pres-dj-kicks-all-day-tickets/862810287?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vGZeb-O",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-13",
-      "time": "14:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/1300098860?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z1kkdvPOd",
       "name": "Eisbären Berlin - Krefeld Pinguine | Box-Seat",
       "date": "2026-12-13",
@@ -70,26 +30,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-krefeld-pinguine-%7C-box-seat-tickets/183065803?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k80A0_F",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-13",
-      "time": "17:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/424164648?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k8zr6jK",
-      "name": "Dayseeker - Creature In The Black Night Tour",
-      "date": "2026-12-13",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.48684",
-      "longitude": "13.42145",
-      "url": "https://www.ticketmaster.de/event/dayseeker-creature-in-the-black-night-tour-tickets/438787713?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vJFZkQb",
@@ -8352,14 +8292,14 @@
       "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16vOPuNOM",
+      "id": "Z698xZC2Z1kGaAefw",
       "name": "SOULY - BASSBABY TOUR 2027",
       "date": "2027-11-27",
       "time": "20:00:00",
       "venue": null,
       "latitude": "52.53117",
       "longitude": "13.45067",
-      "url": "https://www.ticketmaster.de/event/souly-bassbaby-tour-2027-tickets/1825363837?language=en-us"
+      "url": "https://www.ticketmaster.de/event/souly-bassbaby-tour-2027-tickets/309142532?language=en-us"
     },
     {
       "id": "LvZ18QiNNtyFu-TBW6nZ5",
