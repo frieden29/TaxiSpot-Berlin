@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:44:56.246071+00:00",
+  "updatedAt": "2026-12-14T14:16:29.007293+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,16 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z1kkdvPOd",
-      "name": "Eisbären Berlin - Krefeld Pinguine | Box-Seat",
-      "date": "2026-12-13",
-      "time": "14:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/eisbaren-berlin-krefeld-pinguine-%7C-box-seat-tickets/183065803?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z16vJFZkQb",
       "name": "Nikita Shevchuk",
       "date": "2026-12-14",
@@ -43,13 +33,13 @@
     },
     {
       "id": "LvZ18QLFQhseijZZvsRmz",
-      "name": "WIR ARBEITEN DRAN - Stand-up Comedy Berlin",
+      "name": "Wir arbeiten dran – 7 Comedians testen neue Jokes",
       "date": "2026-12-14",
       "time": "20:00:00",
       "venue": "Oblomov Kreuzkoelln",
       "latitude": "52.49017",
       "longitude": "13.42611",
-      "url": "https://www.universe.com/events/wir-arbeiten-dran-stand-up-comedy-berlin-tickets-LF359S?ref=ticketmaster"
+      "url": "https://www.universe.com/events/wir-arbeiten-dran-7-comedians-testen-neue-jokes-tickets-LF359S?ref=ticketmaster"
     },
     {
       "id": "LvZ18QxkY2DCiXZZvGjxJ",
@@ -293,13 +283,13 @@
     },
     {
       "id": "LvZ18QLFQhseijZZvsRmy",
-      "name": "WIR ARBEITEN DRAN - Stand-up Comedy Berlin",
+      "name": "Wir arbeiten dran – 7 Comedians testen neue Jokes",
       "date": "2026-12-21",
       "time": "20:00:00",
       "venue": "Oblomov Kreuzkoelln",
       "latitude": "52.49017",
       "longitude": "13.42611",
-      "url": "https://www.universe.com/events/wir-arbeiten-dran-stand-up-comedy-berlin-tickets-LF359S?ref=ticketmaster"
+      "url": "https://www.universe.com/events/wir-arbeiten-dran-7-comedians-testen-neue-jokes-tickets-LF359S?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1k-Ma4bb",
@@ -533,13 +523,13 @@
     },
     {
       "id": "LvZ18QLFQhseijZZvsRmB",
-      "name": "WIR ARBEITEN DRAN - Stand-up Comedy Berlin",
+      "name": "Wir arbeiten dran – 7 Comedians testen neue Jokes",
       "date": "2026-12-28",
       "time": "20:00:00",
       "venue": "Oblomov Kreuzkoelln",
       "latitude": "52.49017",
       "longitude": "13.42611",
-      "url": "https://www.universe.com/events/wir-arbeiten-dran-stand-up-comedy-berlin-tickets-LF359S?ref=ticketmaster"
+      "url": "https://www.universe.com/events/wir-arbeiten-dran-7-comedians-testen-neue-jokes-tickets-LF359S?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v438Ie3",
@@ -1422,6 +1412,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/583683473?language=en-us"
     },
     {
+      "id": "LvZ18QRYI2gj6HFkbIYaA",
+      "name": "Elysium",
+      "date": "2027-01-24",
+      "time": "17:30:00",
+      "venue": null,
+      "latitude": "52.50032",
+      "longitude": "13.43648",
+      "url": "https://www.universe.com/events/elysium-tickets-3Z61T8?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16vaMb7bK",
       "name": "Atze Schröder - Lovemachine",
       "date": "2027-01-24",
@@ -2080,6 +2080,16 @@
       "latitude": "52.49918",
       "longitude": "13.44514",
       "url": "https://www.ticketmaster.de/event/alex-sampson-the-nonstop-flight-tour-tickets/1877678299?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v7y0bZP",
+      "name": "Alex Sampson | PRIORITY BOARDING Upgrade (No Ticket)",
+      "date": "2027-02-14",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.49918",
+      "longitude": "13.44514",
+      "url": "https://www.ticketmaster.de/event/alex-sampson-%7C-priority-boarding-upgrade-no-ticket--tickets/1139918025?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vJFa_pa",
@@ -4872,6 +4882,16 @@
       "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
     },
     {
+      "id": "LvZ18QiS5kO29inV-BoxS",
+      "name": "Oldtimer Open Air",
+      "date": "2027-05-01",
+      "time": "10:00:00",
+      "venue": null,
+      "latitude": "52.54005",
+      "longitude": "13.21244",
+      "url": "https://www.universe.com/events/oldtimer-open-air-tickets-J89D4S?ref=ticketmaster"
+    },
+    {
       "id": "Z698xZC2Z16ev3bM0P",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-05-01",
@@ -4920,6 +4940,16 @@
       "latitude": "52.52291",
       "longitude": "13.39468",
       "url": "https://www.universe.com/events/darkest-thoughts-improvised-english-stand-up-comedy-game-show-in-berlin-tickets-R3YW86?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QiS5OgsrDxQVUle_",
+      "name": "Oldtimer Open Air",
+      "date": "2027-05-02",
+      "time": "10:00:00",
+      "venue": null,
+      "latitude": "52.54005",
+      "longitude": "13.21244",
+      "url": "https://www.universe.com/events/oldtimer-open-air-tickets-J89D4S?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z1kAOqz17",
@@ -5732,6 +5762,16 @@
       "url": "https://www.ticketmaster.de/event/manifest-%7C-box-seat-in-the-ticketmaster-suite-tickets/1007910106?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kGVjfAA",
+      "name": "MICKY BEISENHERZ - APOKALYPSE & FILTERKAFFEE 2027",
+      "date": "2027-05-23",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/micky-beisenherz-apokalypse--filterkaffee-2027-tickets/334714145?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16v0--U1K",
       "name": "Allie Sherlock - Now I've Said It Tour",
       "date": "2027-05-24",
@@ -6080,6 +6120,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1644185999?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1k1eva0S",
+      "name": "Gabriel Iglesias: The 1976 Tour",
+      "date": "2027-06-11",
+      "time": "20:00:00",
+      "venue": "Tempodrom",
+      "latitude": "52.50152",
+      "longitude": "13.38175",
+      "url": "https://www.ticketmaster.de/event/gabriel-iglesias-the-1976-tour-tickets/282049933?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kOvoVuw",
@@ -7483,13 +7533,13 @@
     },
     {
       "id": "LvZ18Qn0AwyZTF5uKxJd1",
-      "name": "Brews Cruise Vol. 6 – Closing Cruise",
+      "name": "Brews Cruise Vol. 6 – Best of All Cruises",
       "date": "2027-09-04",
       "time": "18:00:00",
       "venue": "Schiffsanlegestelle",
       "latitude": "52.5144",
       "longitude": "13.4159",
-      "url": "https://www.universe.com/events/brews-cruise-vol-6-closing-cruise-tickets-RKWPDT?ref=ticketmaster"
+      "url": "https://www.universe.com/events/brews-cruise-vol-6-best-of-all-cruises-tickets-RKWPDT?ref=ticketmaster"
     },
     {
       "id": "LvZ18QiNNtyFu-TBW6tTX",
