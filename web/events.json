@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:38:24.104726+00:00",
+  "updatedAt": "2026-12-16T21:07:52.333255+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -30,16 +30,6 @@
       "latitude": "52.51092",
       "longitude": "13.46134",
       "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1kupZ7_A",
-      "name": "101 VOICES DEPECHE MODE SPECIAL TRIBUTE | Logen-Seat",
-      "date": "2026-12-16",
-      "time": "20:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/101-voices-depeche-mode-special-tribute-%7C-logen-seat-tickets/356004645?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vOoA4At",
@@ -962,6 +952,16 @@
       "url": "https://www.universe.com/events/saying-the-wrong-thing-english-stand-up-comedy-in-berlin-tickets-Z3TKFP?ref=ticketmaster"
     },
     {
+      "id": "Z698xZC2Z1kp60f_k",
+      "name": "Roosevelt - One Night Only",
+      "date": "2027-01-13",
+      "time": "20:30:00",
+      "venue": "Kantine am Berghain",
+      "latitude": "52.51098",
+      "longitude": "13.44159",
+      "url": "https://www.ticketmaster.de/event/roosevelt-one-night-only-tickets/587914646?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vZMj7fs",
       "name": "Eisbären Berlin - Kölner Haie | Box-Seat",
       "date": "2027-01-14",
@@ -1242,16 +1242,6 @@
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-XY64B1?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z1k4Ik4aS",
-      "name": "Eisbären Berlin - Straubing Tigers | Box-Seat",
-      "date": "2027-01-22",
-      "time": "19:30:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/eisbaren-berlin-straubing-tigers-%7C-box-seat-tickets/568195273?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z1kOZ_7e6",
       "name": "Bekir Develi – Fâni But Funny",
       "date": "2027-01-22",
@@ -1320,16 +1310,6 @@
       "latitude": "52.54634",
       "longitude": "13.40574",
       "url": "https://www.ticketmaster.de/event/pro-climbing-league-finals-tickets/1937566979?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vZ4ZVfA",
-      "name": "Alba Berlin vs. Veolia Towers | Logen-Seat",
-      "date": "2027-01-23",
-      "time": "18:30:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/alba-berlin-vs-veolia-towers-%7C-logen-seat-tickets/1015034505?language=en-us"
     },
     {
       "id": "LvZ18QmEuVUOArLH40kpY",
@@ -2140,16 +2120,6 @@
       "latitude": "52.51986",
       "longitude": "13.32693",
       "url": "https://www.ticketmaster.de/event/cristina-mariani-live-tickets/1988259589?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vO-8ejo",
-      "name": "David Bowie \"Stage\" | Box seat in the Ticketmaster Suite",
-      "date": "2027-02-14",
-      "time": "20:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/david-bowie-stage-%7C-box-seat-in-the-ticketmaster-suite-tickets/1821402711?language=en-us"
     },
     {
       "id": "LvZ18Qw7FzcibkkH0P-we",
@@ -4312,6 +4282,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/188959746?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1ku9qt4g",
+      "name": "Luke Mockridge - Geht wieder",
+      "date": "2027-04-10",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/luke-mockridge-geht-wieder-tickets/357769575?language=en-us"
+    },
+    {
       "id": "LvZ18QmRUwU3mtxaaNqiL",
       "name": "Darkest Thoughts — Improvised English Stand-Up Comedy Game-Show in Berlin",
       "date": "2027-04-10",
@@ -4450,6 +4430,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/478130684?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v4JaE8V",
+      "name": "Northlane",
+      "date": "2027-04-16",
+      "time": "19:00:00",
+      "venue": null,
+      "latitude": "52.48684",
+      "longitude": "13.42145",
+      "url": "https://www.ticketmaster.de/event/northlane-tickets/1566267434?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kvY1FqS",
@@ -4852,16 +4842,6 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/14774800?language=en-us"
     },
     {
-      "id": "Z698xZC2Z16vASP7bw",
-      "name": "Der Herr der Ringe – Die zwei Türme | Logen-Seat",
-      "date": "2027-04-24",
-      "time": "18:30:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/der-herr-der-ringe--die-zwei-turme-%7C-logen-seat-tickets/1173944632?language=en-us"
-    },
-    {
       "id": "LvZ18QiNNtyFu-TBW6tTl",
       "name": "Sinatra Night Berlin",
       "date": "2027-04-24",
@@ -5033,13 +5013,13 @@
     },
     {
       "id": "Z698xZC2Z1kaMbAbt",
-      "name": "DIE LEUTE LIEBEN DAS - LIVE 2027",
+      "name": "DIE LEUTE LIEBEN DAS - TOUR 2027",
       "date": "2027-04-30",
       "time": "19:30:00",
       "venue": "PUNCH L!NE Club Berlin",
       "latitude": "52.50738",
       "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-leute-lieben-das-live-2027-tickets/277605629?language=en-us"
+      "url": "https://www.ticketmaster.de/event/die-leute-lieben-das-tour-2027-tickets/277605629?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vvok_Fx",
