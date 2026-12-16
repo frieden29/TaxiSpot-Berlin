@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:59:32.343639+00:00",
+  "updatedAt": "2026-12-16T08:38:24.104726+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -590,16 +590,6 @@
       "latitude": "52.53054",
       "longitude": "13.42819",
       "url": "https://www.universe.com/events/the-art-of-nye-silvesterparty-an-der-greifswalder-strasse-tickets-2V6BGQ?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vOw-I-K",
-      "name": "NIMO: Home Sweet Home Arena Tour 2026",
-      "date": "2026-12-31",
-      "time": null,
-      "venue": null,
-      "latitude": "52.53117",
-      "longitude": "13.45067",
-      "url": "https://www.ticketmaster.de/event/nimo-home-sweet-home-arena-tour-2026-tickets/1832868853?language=en-us"
     },
     {
       "id": "Z698xZC2Z1k-_bdFZ",
@@ -3412,6 +3402,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1735828937?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1k-OQ_Qp",
+      "name": "Frei.Wild \"Von Heimat zu Heimat\" - Die Show zum Buch",
+      "date": "2027-03-15",
+      "time": "18:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/freiwild-von-heimat-zu-heimat-die-show-zum-buch-tickets/860699696?language=en-us"
+    },
+    {
       "id": "LvZ18Qw7FzcibkkH0P-wk",
       "name": "Wir arbeiten dran – 7 Comedians testen neue Jokes",
       "date": "2027-03-15",
@@ -3420,6 +3420,16 @@
       "latitude": "52.49017",
       "longitude": "13.42611",
       "url": "https://www.universe.com/events/wir-arbeiten-dran-7-comedians-testen-neue-jokes-tickets-LF359S?ref=ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z16v7YkaOp",
+      "name": "Frei.Wild \"Von Heimat zu Heimat\" - Die Show zum Buch",
+      "date": "2027-03-15",
+      "time": "21:45:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/freiwild-von-heimat-zu-heimat-die-show-zum-buch-tickets/1130189816?language=en-us"
     },
     {
       "id": "LvZ18Qs0ipK9lUSSxEyod",
@@ -4772,6 +4782,16 @@
       "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-%7C-box-seat-tickets/1365225797?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1kGw_pZa",
+      "name": "Chase Atlantic — DON’T LOOK DOWN TOUR | Premium Packages",
+      "date": "2027-04-22",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/chase-atlantic--dont-look-down-tour-%7C-premium-packages-tickets/332656009?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1k-yq40f",
       "name": "Cirque du Soleil ALIZÉ",
       "date": "2027-04-23",
@@ -5390,6 +5410,16 @@
       "latitude": "52.52076",
       "longitude": "13.38837",
       "url": "https://www.ticketmaster.de/event/john-legend-muse-tour-tickets/797561504?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1k_JjMoP",
+      "name": "John Legend - Muse Tour",
+      "date": "2027-05-11",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.52076",
+      "longitude": "13.38837",
+      "url": "https://www.ticketmaster.de/event/john-legend-muse-tour-tickets/666737465?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vqb1dbO",
@@ -6550,6 +6580,16 @@
       "latitude": "52.5076",
       "longitude": "13.37386",
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1163200588?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vPAvOZo",
+      "name": "HURTS - Live 2027",
+      "date": "2027-06-18",
+      "time": "19:00:00",
+      "venue": null,
+      "latitude": "52.54005",
+      "longitude": "13.21244",
+      "url": "https://www.ticketmaster.de/event/hurts-live-2027-tickets/1945060011?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v397k47",
@@ -7892,6 +7932,16 @@
       "url": "https://www.ticketmaster.de/event/kpop-demon-hunters-golden-world-tour-%7C-box-seat-tickets/643012782?language=en-us"
     },
     {
+      "id": "Z698xZC2Z1krk13-S",
+      "name": "NIMO: Home Sweet Home Arena Tour 2026",
+      "date": "2027-09-15",
+      "time": "20:00:00",
+      "venue": "Uber Eats Music Hall",
+      "latitude": "52.50512",
+      "longitude": "13.44341",
+      "url": "https://www.ticketmaster.de/event/nimo-home-sweet-home-arena-tour-2026-tickets/786292873?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z1k7xFkff",
       "name": "KPOP DEMON HUNTERS - GOLDEN WORLD TOUR | Box seat",
       "date": "2027-09-16",
@@ -8180,6 +8230,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-%7C-box-seat-tickets/1593928726?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16vvtvNOY",
+      "name": "Slayyyter - wor$t man in the world tour | Premium Packages",
+      "date": "2027-10-04",
+      "time": "19:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-%7C-premium-packages-tickets/1069063830?language=en-us"
     },
     {
       "id": "Z698xZC2Z1A-0E8t",
@@ -8510,6 +8570,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/kontra-k-aus-der-asche-tour-2027-%7C-box-seat-tickets/1847919429?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v8kZKJ7",
+      "name": "POLITIK MIT ANNE WILL",
+      "date": "2027-11-02",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/politik-mit-anne-will-tickets/1406013984?language=en-us"
     },
     {
       "id": "Z698xZC2Z16va0bxap",
@@ -8980,16 +9050,6 @@
       "latitude": "52.52076",
       "longitude": "13.38837",
       "url": "https://www.ticketmaster.de/event/jan-preuss--v-erzieher--jetzt-wird-aufgeraumt-tickets/88250907?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vG-1oAM",
-      "name": "NIMO: Home Sweet Home Arena Tour 2026",
-      "date": "2028-12-31",
-      "time": null,
-      "venue": null,
-      "latitude": "52.53117",
-      "longitude": "13.45067",
-      "url": "https://www.ticketmaster.de/event/nimo-home-sweet-home-arena-tour-2026-tickets/1321291177?language=en-us"
     }
   ]
 }
