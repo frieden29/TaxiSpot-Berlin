@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:14:22.806645+00:00",
+  "updatedAt": "2026-12-17T22:09:42.987202+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,16 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16vOoA4At",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-17",
-      "time": "18:30:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1811155169?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z1k-kjI_0",
       "name": "Die Fantastischen Vier - Der letzte Bus | Box seat",
       "date": "2026-12-17",
@@ -40,16 +30,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/die-fantastischen-vier-der-letzte-bus-%7C-box-seat-tickets/846728664?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kjt49_8",
-      "name": "Ibeyi",
-      "date": "2026-12-17",
-      "time": "20:00:00",
-      "venue": "Columbia Theater",
-      "latitude": "52.48461",
-      "longitude": "13.3915",
-      "url": "https://www.ticketmaster.de/event/ibeyi-tickets/729557650?language=en-us"
     },
     {
       "id": "Z698xZC2Z16eZsPA7V",
@@ -8150,6 +8130,16 @@
       "latitude": "52.49017",
       "longitude": "13.42611",
       "url": "https://www.universe.com/events/wir-arbeiten-dran-7-comedians-testen-neue-jokes-tickets-LF359S?ref=ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1k07u97t",
+      "name": "MAPHIA live - Alles für die Tiere, immer.",
+      "date": "2027-09-29",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.50127",
+      "longitude": "13.34793",
+      "url": "https://www.ticketmaster.de/event/maphia-live-alles-fur-die-tiere-immer-tickets/904357129?language=en-us"
     },
     {
       "id": "Z698xZC2Z16v76-b7t",
