@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:52:53.445663+00:00",
+  "updatedAt": "2026-12-18T22:03:53.328324+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,26 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16eZsPA7V",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-18",
-      "time": "15:30:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/2031945134?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vCa7ee3",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-18",
-      "time": "16:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1389102092?language=en-us"
-    },
-    {
       "id": "Z698xZC2Z16vxKCZZV",
       "name": "Eisbären Berlin - Nürnberg Icetigers | Box-Seat",
       "date": "2026-12-18",
@@ -50,16 +30,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-nurnberg-icetigers-%7C-box-seat-tickets/1893380034?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16v-sjfGw",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-18",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1871714332?language=en-us"
     },
     {
       "id": "LvZ18QxkmlR0HqZZvegeg",
@@ -4462,6 +4432,16 @@
       "url": "https://www.ticketmaster.de/event/morgan-jay-la-dolce-vita-tour-tickets/70288773?language=en-us"
     },
     {
+      "id": "Z698xZC2Z16vQ3QoqN",
+      "name": "Enni - Nemesis Full Band Show",
+      "date": "2027-04-16",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.50833",
+      "longitude": "13.45493",
+      "url": "https://www.ticketmaster.de/event/enni-nemesis-full-band-show-tickets/1692691763?language=en-us"
+    },
+    {
       "id": "Z698xZC2Z16vZyQou3",
       "name": "Marco Gianni - Jubiläumsspecial Berlin",
       "date": "2027-04-16",
@@ -4610,6 +4590,16 @@
       "latitude": "52.53117",
       "longitude": "13.45067",
       "url": "https://www.ticketmaster.de/event/thirty-seconds-to-mars-presents-a-beautiful-lie-vs-this-is-war-%7C-vip-tickets/270230763?language=en-us"
+    },
+    {
+      "id": "LvZ18QRip194cKAD7Q_Gn",
+      "name": "Chetes - Europa Tour 2027 | Berlin",
+      "date": "2027-04-19",
+      "time": "20:00:00",
+      "venue": null,
+      "latitude": "52.53818",
+      "longitude": "13.41259",
+      "url": "https://www.universe.com/events/chetes-europa-tour-2027-berlin-tickets-MT9P1K?ref=ticketmaster"
     },
     {
       "id": "LvZ18Qw7FzNZ910ev9mmt",
@@ -7112,6 +7102,16 @@
       "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1814388178?language=en-us"
     },
     {
+      "id": "LvZ18QsQ2i4se4AYuTmhB",
+      "name": "Lollapalooza Berlin 2027 presented by essence I Flex Day Ticket",
+      "date": "2027-07-17",
+      "time": "10:00:00",
+      "venue": null,
+      "latitude": "52.51452",
+      "longitude": "13.24326",
+      "url": "https://www.universe.com/events/lollapalooza-berlin-2027-presented-by-essence-i-flex-day-ticket-tickets-NBS0Q3?ref=ticketmaster"
+    },
+    {
       "id": "LvZ18QPw3gWS_zt41-miS",
       "name": "Lollapalooza Berlin 2027 presented by essence",
       "date": "2027-07-17",
@@ -9040,6 +9040,16 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/carolin-kebekus-inferna-live-2028-%7C-box-seat-tickets/1278986015?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z1kGv_9-b",
+      "name": "Carolin Kebekus - Inferna - Live 2028 | Premium Packages",
+      "date": "2028-02-18",
+      "time": "20:00:00",
+      "venue": "Uber Arena",
+      "latitude": "52.50573",
+      "longitude": "13.44314",
+      "url": "https://www.ticketmaster.de/event/carolin-kebekus-inferna-live-2028-%7C-premium-packages-tickets/301657858?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vbpQboN",
