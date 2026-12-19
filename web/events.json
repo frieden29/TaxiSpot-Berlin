@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:18:32.625459+00:00",
+  "updatedAt": "2026-12-19T21:24:12.849392+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,36 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z16vjN8IZY",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-19",
-      "time": "14:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/1723428030?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vxkue73",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-19",
-      "time": "16:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1886342112?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kF7fA3k",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-19",
-      "time": "17:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/204505486?language=en-us"
-    },
-    {
       "id": "LvZ18Q34E1_wFqZZvlNAN",
       "name": "Sinatra Night Berlin",
       "date": "2026-12-19",
@@ -60,16 +30,6 @@
       "latitude": "52.50482",
       "longitude": "13.33901",
       "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16v8ZpKvg",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-19",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1400593075?language=en-us"
     },
     {
       "id": "LvZ18QhILAY3xtOZ0ba3n",
