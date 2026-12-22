@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:10:13.299330+00:00",
+  "updatedAt": "2026-12-22T23:12:06.544247+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,46 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1koPOo4p",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-22",
-      "time": "16:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/465811556?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k4PPo43",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-22",
-      "time": "17:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/565951552?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z16vxkZz89",
-      "name": "Alba Berlin vs. Slavia Prag | Logen-Seat",
-      "date": "2026-12-22",
-      "time": "20:00:00",
-      "venue": "Uber Arena",
-      "latitude": "52.50573",
-      "longitude": "13.44314",
-      "url": "https://www.ticketmaster.de/event/alba-berlin-vs-slavia-prag-%7C-logen-seat-tickets/1886038417?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k06FJqe",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-22",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/907226742?language=en-us"
     },
     {
       "id": "Z698xZC2Z1AgqSvw",
