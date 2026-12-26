@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:14:26.201607+00:00",
+  "updatedAt": "2026-12-26T21:55:42.219262+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -22,26 +22,6 @@
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
     },
     {
-      "id": "Z698xZC2Z1kFfFK4-",
-      "name": "Die Weihnachtsbäckerei",
-      "date": "2026-12-26",
-      "time": "15:00:00",
-      "venue": "PUNCH L!NE Club Berlin",
-      "latitude": "52.50738",
-      "longitude": "13.37218",
-      "url": "https://www.ticketmaster.de/event/die-weihnachtsbackerei-tickets/214213561?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1k184dOA",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-26",
-      "time": "16:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/290543805?language=en-us"
-    },
-    {
       "id": "LvZ18QJIfu6UYLqD6qagM",
       "name": "Sinatra Night Berlin",
       "date": "2026-12-26",
@@ -50,16 +30,6 @@
       "latitude": "52.50482",
       "longitude": "13.33901",
       "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z1k_8-AQe",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-26",
-      "time": "20:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/650845682?language=en-us"
     },
     {
       "id": "Z698xZC2Z1kr9o0_8",
