@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:45:23.792733+00:00",
+  "updatedAt": "2026-12-28T22:33:12.215689+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -20,26 +20,6 @@
       "latitude": "52.50489",
       "longitude": "13.33628",
       "url": "https://www.universe.com/events/schenke-berlin-dein-licht-baum-patenschaft-schenken-tickets-F30LG9?ref=ticketmaster"
-    },
-    {
-      "id": "Z698xZC2Z16vAxOwo6",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-28",
-      "time": "13:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/1162832447?language=en-us"
-    },
-    {
-      "id": "Z698xZC2Z1kANFx73",
-      "name": "Cirque du Soleil ALIZÉ",
-      "date": "2026-12-28",
-      "time": "17:00:00",
-      "venue": null,
-      "latitude": "52.5076",
-      "longitude": "13.37386",
-      "url": "https://www.ticketmaster.de/event/cirque-du-soleil-alize-tickets/163222112?language=en-us"
     },
     {
       "id": "LvZ18QLFQhseijZZvsRmB",
@@ -70,16 +50,6 @@
       "latitude": "52.50573",
       "longitude": "13.44314",
       "url": "https://www.ticketmaster.de/event/eisbaren-berlin-augsburger-panther-%7C-box-seat-tickets/1132374087?language=en-us"
-    },
-    {
-      "id": "LvZ18Qs0Rpwh5dS1RgTAF",
-      "name": "Lachkater Die Stand Up Comedy Show",
-      "date": "2026-12-29",
-      "time": "20:00:00",
-      "venue": "Al Hamra",
-      "latitude": "52.54291",
-      "longitude": "13.42071",
-      "url": "https://www.universe.com/events/lachkater-die-stand-up-comedy-show-tickets-0DY124?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16v_Ke7Z-",
