@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:14:47.173616+00:00",
+  "updatedAt": "2026-12-29T20:01:18.967354+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -560,16 +560,6 @@
       "latitude": "52.53041",
       "longitude": "13.4102",
       "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-T3GW82?ref=ticketmaster"
-    },
-    {
-      "id": "LvZ18QiNNtyFu-TBW6tTq",
-      "name": "Sinatra Night Berlin",
-      "date": "2027-01-16",
-      "time": "19:30:00",
-      "venue": null,
-      "latitude": "52.50482",
-      "longitude": "13.33901",
-      "url": "https://www.universe.com/events/sinatra-night-berlin-tickets-F5DCYB?ref=ticketmaster"
     },
     {
       "id": "Z698xZC2Z16vFef7o7",
@@ -8540,6 +8530,26 @@
       "latitude": "52.49017",
       "longitude": "13.42611",
       "url": "https://www.universe.com/events/wir-arbeiten-dran-7-comedians-testen-neue-jokes-tickets-LF359S?ref=ticketmaster"
+    },
+    {
+      "id": "Z698xZC2Z1kGpZFf8",
+      "name": "Dr. Pop: Hitverdächtig – Der musikalische Jahresrückblick",
+      "date": "2027-12-31",
+      "time": "16:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/dr-pop-hitverdachtig--der-musikalische-jahresruckblick-tickets/316008510?language=en-us"
+    },
+    {
+      "id": "Z698xZC2Z16v-_jJko",
+      "name": "Dr. Pop: Hitverdächtig – Der musikalische Jahresrückblick",
+      "date": "2027-12-31",
+      "time": "20:00:00",
+      "venue": "PUNCH L!NE Club Berlin",
+      "latitude": "52.50738",
+      "longitude": "13.37218",
+      "url": "https://www.ticketmaster.de/event/dr-pop-hitverdachtig--der-musikalische-jahresruckblick-tickets/1859726191?language=en-us"
     },
     {
       "id": "Z698xZC2Z16vfI1kAa",
