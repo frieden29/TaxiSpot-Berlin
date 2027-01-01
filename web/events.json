@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:01:07.831579+00:00",
+  "updatedAt": "2027-01-01T19:55:37.398509+00:00",
   "events": [
     {
       "id": "LvZ18Qc9XRMvjFWfNNQZZ",
@@ -1210,6 +1210,16 @@
       "latitude": "52.52601",
       "longitude": "13.39366",
       "url": "https://www.universe.com/events/the-epic-comedy-showcase-english-stand-up-comedy-in-berlin-tickets-8XCKH7?ref=ticketmaster"
+    },
+    {
+      "id": "LvZ18QmEol9WYjztW0FeQ",
+      "name": "Laughs, Pizza & Shots – English Comedy Night in the Heart of Berlin!",
+      "date": "2027-02-06",
+      "time": "19:00:00",
+      "venue": "Cosmic Comedy Club",
+      "latitude": "52.53041",
+      "longitude": "13.4102",
+      "url": "https://www.universe.com/events/laughs-pizza-shots-english-comedy-night-in-the-heart-of-berlin-tickets-BYN62C?ref=ticketmaster"
     },
     {
       "id": "LvZ18QsQgNh1sDasOx7qf",
